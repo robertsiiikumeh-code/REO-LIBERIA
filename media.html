@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Media | REO-LIBERIA</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --red: #d51f26;
+      --blue: #29286f;
+      --ink: #1d1d1f;
+      --surface: #f4f5f8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 5vw;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+    }
+
+    header span {
+      color: var(--blue);
+      font-size: clamp(1.25rem, 4vw, 2rem);
+      font-weight: 800;
+    }
+
+    main {
+      width: min(1180px, 90vw);
+      margin: 0 auto;
+      padding: 3rem 0 4rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      color: var(--blue);
+    }
+
+    main > p {
+      margin: 0 0 2rem;
+      color: #555;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .gallery figure {
+      margin: 0;
+      overflow: hidden;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 6px 20px rgba(35, 35, 70, 0.12);
+    }
+
+    .gallery img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .gallery .logo-card img {
+      object-fit: contain;
+      background: #fff;
+    }
+
+    .gallery figcaption {
+      padding: 0.85rem 1rem;
+      font-weight: 700;
+      color: var(--red);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="assets/media/logo.jpeg" alt="REO-LIBERIA logo">
+    <span>REO-LIBERIA</span>
+  </header>
+
+  <main>
+    <h1>Media</h1>
+    <p>Highlights from REO-LIBERIA activities and community events.</p>
+
+    <section class="gallery" aria-label="REO-LIBERIA photo gallery">
+      <figure class="logo-card">
+        <img src="assets/media/logo.jpeg" alt="REO-LIBERIA official logo">
+        <figcaption>Official Logo</figcaption>
+      </figure>
+
+      <figure>
+        <img src="assets/media/pic-1.jpeg" alt="REO-LIBERIA activity">
+        <figcaption>Community Activity 1</figcaption>
+      </figure>
+
+      <figure>
+        <img src="assets/media/pic-2.jpeg" alt="REO-LIBERIA activity">
+        <figcaption>Community Activity 2</figcaption>
+      </figure>
+
+      <figure>
+        <img src="assets/media/pic-3.jpeg" alt="REO-LIBERIA activity">
+        <figcaption>Community Activity 3</figcaption>
+      </figure>
+
+      <figure>
+        <img src="assets/media/pic-4.jpeg" alt="REO-LIBERIA activity">
+        <figcaption>Community Activity 4</figcaption>
+      </figure>
+
+      <figure>
+        <img src="assets/media/pic-5.jpeg" alt="REO-LIBERIA activity">
+        <figcaption>Community Activity 5</figcaption>
+      </figure>
+
+      <figure>
+        <img src="assets/media/pic-6.jpeg" alt="REO-LIBERIA activity">
+        <figcaption>Community Activity 6</figcaption>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>
