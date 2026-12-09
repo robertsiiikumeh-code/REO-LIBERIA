@@ -32,7 +32,7 @@ export default function LeadershipPage() {
                 Experienced Liberian Educators, Evaluators &amp; Civic Stewards
               </h1>
               <p className="mt-5 text-base leading-relaxed text-[#0D2B24]/80">
-                RIO Liberia is led by practitioners who combine deep Liberian classroom roots with
+                REO-LIBERIA is led by practitioners who combine deep Liberian classroom roots with
                 rigorous Monitoring &amp; Evaluation standards, transparent financial governance, and
                 county-wide community trust.
               </p>
@@ -57,7 +57,7 @@ export default function LeadershipPage() {
               <div className="overflow-hidden rounded-3xl border border-[#E5DDD0] bg-white shadow-lg">
                 <img
                   src="/images/leadership-team.jpg"
-                  alt="RIO Liberia executive and program leadership collaborating in Monrovia"
+                  alt="REO-LIBERIA executive and program leadership collaborating in Monrovia"
                   className="aspect-[16/10] w-full object-cover"
                 />
               </div>

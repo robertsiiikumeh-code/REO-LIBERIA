@@ -7,6 +7,7 @@ import {
   Eye,
   HeartHandshake,
   MapPin,
+  Quote,
   Target,
 } from 'lucide-react';
 import { IMPACT_STATS, ORG_INFO } from '../data/organizationData';
@@ -46,7 +47,7 @@ const MILESTONES = [
       'Established by Liberian educators and development practitioners to bridge the gap between classroom theory and analytical readiness.',
   },
   {
-    year: '2020',
+    year: '2024',
     title: 'Launch of CRITISAP Cohort Model',
     detail:
       'Introduced the month-long Critical Thinking Students Advancement Program across 14 Montserrado secondary schools.',
@@ -74,21 +75,26 @@ export default function AboutPage() {
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#C86D2D]">
-                About RIO Liberia
+                About REO-LIBERIA
               </span>
               <h1 className="mt-3 font-serif text-4xl font-bold leading-tight text-[#0D2B24] sm:text-5xl">
-                Rooted in Liberia. Driven by Critical Inquiry &amp; Honest Evidence.
+                History of REO-LIBERIA
               </h1>
-              <p className="mt-5 text-base leading-relaxed text-[#0D2B24]/80 sm:text-lg">
-                Founded in {ORG_INFO.foundedYear} in Paynesville, Montserrado County,{' '}
-                <strong>{ORG_INFO.name}</strong> ({ORG_INFO.fullName}) is a Liberian-led
-                educational advancement, youth leadership, and Monitoring &amp; Evaluation
-                organization.
+              <p className="mt-5 text-base leading-relaxed text-[#0D2B24]/85 sm:text-lg">
+                The Revealers Educating Organization (<strong>REO-LIBERIA</strong>) is a nonprofit,
+                education-focused organization founded on January 5, 2024, by a few young educators
+                and researchers. It is committed to transforming lives through education,
+                mentorship, career guidance, critical thinking, educational support, and
+                professional branding.
               </p>
-              <p className="mt-4 text-base leading-relaxed text-[#0D2B24]/75">
-                We believe Liberia’s long-term transformation depends on two reinforcing pillars:
-                young citizens trained to think critically and creatively, and institutions guided
-                by rigorous, transparent Monitoring &amp; Evaluation data.
+              <p className="mt-4 text-base leading-relaxed text-[#0D2B24]/80">
+                Through innovative physical and virtual programs, REO-LIBERIA has reached over 700
+                individuals, including students, teachers, and other professionals, contributing to
+                educational advancement and personal development.
+              </p>
+              <p className="mt-4 text-base leading-relaxed text-[#0D2B24]/80">
+                We believe every individual has untapped potential worth discovering, nurturing, and
+                developing through services shaping, impacts connecting, and legacies defining.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
@@ -111,7 +117,7 @@ export default function AboutPage() {
               <div className="overflow-hidden rounded-3xl border border-[#E5DDD0] bg-white shadow-lg">
                 <img
                   src="/images/community-impact.jpg"
-                  alt="Liberian youth and educator collaborating at the RIO Liberia community learning hub"
+                  alt="Liberian youth and educator collaborating at the REO-LIBERIA community learning hub"
                   className="aspect-[4/3] w-full object-cover"
                 />
                 <div className="border-t border-[#E5DDD0] bg-white p-5">
@@ -130,34 +136,43 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Mission & Vision */}
+      {/* Vision, Mission & Motto */}
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-6 md:grid-cols-2">
-            <div className="rounded-3xl border border-[#E5DDD0] bg-white p-8 shadow-xs">
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#155E4B] text-white">
-                <Target className="h-5 w-5" />
-              </div>
-              <h2 className="mt-5 font-serif text-2xl font-bold text-[#0D2B24]">Our Mission</h2>
-              <p className="mt-3 text-base leading-relaxed text-[#0D2B24]/80">
-                To unlock the analytical, creative, and civic potential of Liberian youth and
-                educators through constructivist programs like CRITISAP, while strengthening
-                development accountability through independent Monitoring, Evaluation, and Learning
-                (M&amp;E) systems.
-              </p>
-            </div>
-
             <div className="rounded-3xl border border-[#E5DDD0] bg-[#0D2B24] p-8 text-white shadow-xs">
               <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#E09F3E] text-[#0D2B24]">
                 <Eye className="h-5 w-5" />
               </div>
-              <h2 className="mt-5 font-serif text-2xl font-bold">Our Vision</h2>
-              <p className="mt-3 text-base leading-relaxed text-emerald-100/85">
-                A prosperous, self-reliant Liberia where every young person reasons with clarity,
-                leads with ethical courage, and participates in communities governed by transparent,
-                evidence-backed decisions.
+              <h2 className="mt-5 font-serif text-2xl font-bold">Vision</h2>
+              <p className="mt-3 text-base leading-relaxed text-emerald-100/90">
+                To become a household name and a leading force in making quality education
+                accessible to all.
               </p>
             </div>
+
+            <div className="rounded-3xl border border-[#E5DDD0] bg-white p-8 shadow-xs">
+              <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#155E4B] text-white">
+                <Target className="h-5 w-5" />
+              </div>
+              <h2 className="mt-5 font-serif text-2xl font-bold text-[#0D2B24]">Mission</h2>
+              <p className="mt-3 text-base leading-relaxed text-[#0D2B24]/80">
+                To unlock human potential by providing transformative educational opportunities,
+                impactful programs, mentorship, and support that empower every learner to excel.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-6 rounded-3xl border border-[#E5DDD0] bg-[#F2EDE4]/70 px-8 py-7 text-center shadow-xs">
+            <div className="mx-auto inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#C86D2D]/15 text-[#C86D2D]">
+              <Quote className="h-5 w-5" />
+            </div>
+            <p className="mt-3 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#C86D2D]">
+              Motto
+            </p>
+            <p className="mt-2 font-serif text-2xl font-bold text-[#0D2B24] sm:text-3xl">
+              &ldquo;Serving to Get Prepared for the Worst&rdquo;
+            </p>
           </div>
         </div>
       </section>
@@ -232,7 +247,7 @@ export default function AboutPage() {
                   Snapshot of Impact
                 </h3>
                 <p className="mt-2 text-sm text-[#0D2B24]/75">
-                  Verified outputs tracked across RIO Liberia’s educational and M&amp;E portfolios.
+                  Verified outputs tracked across REO-LIBERIA’s educational and M&amp;E portfolios.
                 </p>
                 <div className="mt-6 space-y-4">
                   {IMPACT_STATS.map((stat) => (
