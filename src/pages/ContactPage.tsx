@@ -1,7 +1,9 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { CheckCircle2, Clock, Mail, MapPin, Phone, Send } from 'lucide-react';
+import { CheckCircle2, Clock, Facebook, Mail, MapPin, Phone, Send } from 'lucide-react';
 import { ORG_INFO, PROGRAMS } from '../data/organizationData';
+
+const PHONE_NUMBERS = ['0880347240', '0778665382', '0776171272', '0888620934', '0881075249'];
 
 const COUNTY_HUBS = [
   { county: 'Montserrado County (HQ)', detail: 'Paynesville Police Academy Road & Central Monrovia' },
@@ -115,8 +117,32 @@ export default function ContactPage() {
                       <Phone className="h-5 w-5" />
                     </div>
                     <div>
-                      <p className="font-semibold text-[#0D2B24]">Office Telephone</p>
-                      <p className="mt-0.5 text-[#0D2B24]/75">{ORG_INFO.phone}</p>
+                      <p className="font-semibold text-[#0D2B24]">Phone Numbers</p>
+                      <p className="mt-0.5 leading-relaxed text-[#0D2B24]/75">
+                        {PHONE_NUMBERS.map((num, idx) => (
+                          <span key={num}>
+                            <a
+                              href={`tel:${num}`}
+                              className="font-medium text-[#155E4B] hover:underline"
+                            >
+                              {num}
+                            </a>
+                            {idx < PHONE_NUMBERS.length - 1 ? ' / ' : ''}
+                          </span>
+                        ))}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3.5">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#FBF0DA] text-[#C86D2D]">
+                      <Facebook className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#0D2B24]">Facebook</p>
+                      <p className="mt-0.5 font-medium text-[#155E4B]">
+                        Revealers Educating Organization
+                      </p>
                     </div>
                   </div>
 

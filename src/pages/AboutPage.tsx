@@ -2,87 +2,81 @@ import { Link } from 'react-router-dom';
 import {
   ArrowRight,
   Award,
-  CheckCircle2,
-  Compass,
+  BookOpen,
+  Briefcase,
+  Calendar,
   Eye,
-  HeartHandshake,
-  MapPin,
+  Gift,
+  Lightbulb,
   Quote,
+  Sparkles,
   Target,
+  Users,
 } from 'lucide-react';
-import { IMPACT_STATS, ORG_INFO } from '../data/organizationData';
 
-const CORE_VALUES = [
-  {
-    title: 'Critical Inquiry Over Rote Recall',
-    description:
-      'We champion constructivist learning that trains Liberian students and educators to question assumptions, test evidence, and reason independently.',
-    icon: Compass,
-  },
-  {
-    title: 'Evidence & Accountability',
-    description:
-      'Every project is anchored by transparent Monitoring & Evaluation indicators, honest field audits, and direct feedback to the communities involved.',
-    icon: Target,
-  },
-  {
-    title: 'Inclusive National Reach',
-    description:
-      'From Paynesville and Monrovia classrooms to rural schools in Bong, Nimba, and Grand Bassa, opportunity should never depend on zip code or gender.',
-    icon: HeartHandshake,
-  },
-  {
-    title: 'Civic Integrity',
-    description:
-      'We model fiduciary discipline, youth safeguarding, and ethical governance across every partnership and donor commitment.',
-    icon: Award,
-  },
+const OBJECTIVES = [
+  'Promote accessible education',
+  'Empower learners through career mentorship and guidance',
+  'Develop critical thinking skills',
+  'Provide educational support to underprivileged learners',
+  'Promote professional image and branding',
 ];
 
-const MILESTONES = [
+const PROGRAMS_LIST = [
   {
-    year: '2018',
-    title: 'Founded in Paynesville, Liberia',
-    detail:
-      'Established by Liberian educators and development practitioners to bridge the gap between classroom theory and analytical readiness.',
+    number: '01',
+    title: 'WASSCE/WAEC Tutorial Program',
+    description:
+      'Provides academic support to national examination candidates by reviewing examination-related contents, strengthening subject knowledge, and preparing them for successful performance in the WASSCE/WAEC examinations.',
+    icon: BookOpen,
   },
   {
-    year: '2024',
-    title: 'Launch of CRITISAP Cohort Model',
-    detail:
-      'Introduced the month-long Critical Thinking Students Advancement Program across 14 Montserrado secondary schools.',
+    number: '02',
+    title: 'Critical Thinking Students Advancement Program (CRITISAP)',
+    description:
+      "Develops students' critical thinking, problem-solving, decision-making, and creative reasoning abilities to help them think independently and outside the box.",
+    icon: Lightbulb,
   },
   {
-    year: '2022',
-    title: 'Dedicated Monitoring & Evaluation Practice',
-    detail:
-      'Formalized our independent M&E / MEAL unit to support local NGOs, school networks, and community resilience projects with digital field data.',
+    number: '03',
+    title: 'Career Expertise Motivation Program (CEMP)',
+    description:
+      'Guides and motivates learners and individuals in identifying, exploring, and pursuing suitable career paths through mentorship and career development activities.',
+    icon: Briefcase,
   },
   {
-    year: '2026',
-    title: '9-County Footprint & Expanded Learning Hub',
-    detail:
-      'Expanded to 4,800+ student fellows, 640+ trained educators, and 34 completed Monitoring & Evaluation assessments nationwide.',
+    number: '04',
+    title: 'Giveaway Charity Program',
+    description:
+      'Supports underprivileged students by providing essential educational materials to promote access to learning and improve their educational experiences.',
+    icon: Gift,
+  },
+  {
+    number: '05',
+    title: 'Mitigating Professional Pandemics (MPP) through Professional Image and Branding (PIB)',
+    description:
+      'An online professional development platform designed to help individuals build, enhance, and promote positive professional images, identities, and personal brands.',
+    icon: Sparkles,
   },
 ];
 
 export default function AboutPage() {
   return (
     <div>
-      {/* Page Hero */}
+      {/* Page Hero / Organization Overview */}
       <section className="border-b border-[#E5DDD0] bg-[#F2EDE4]/60 py-14 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#C86D2D]">
-                About REO-LIBERIA
+                About Us
               </span>
               <h1 className="mt-3 font-serif text-4xl font-bold leading-tight text-[#0D2B24] sm:text-5xl">
-                History of REO-LIBERIA
+                The Revealers Educating Organization (REO-LIBERIA)
               </h1>
               <p className="mt-5 text-base leading-relaxed text-[#0D2B24]/85 sm:text-lg">
                 The Revealers Educating Organization (<strong>REO-LIBERIA</strong>) is a nonprofit,
-                education-focused organization founded on January 5, 2024, by a few young educators
+                education-focused organization founded on January 5, 2024, by few young educators
                 and researchers. It is committed to transforming lives through education,
                 mentorship, career guidance, critical thinking, educational support, and
                 professional branding.
@@ -117,17 +111,23 @@ export default function AboutPage() {
               <div className="overflow-hidden rounded-3xl border border-[#E5DDD0] bg-white shadow-lg">
                 <img
                   src="/images/community-impact.jpg"
-                  alt="Liberian youth and educator collaborating at the REO-LIBERIA community learning hub"
+                  alt="REO-LIBERIA educational mentorship and student empowerment"
                   className="aspect-[4/3] w-full object-cover"
                 />
                 <div className="border-t border-[#E5DDD0] bg-white p-5">
-                  <div className="flex items-center gap-2 text-xs font-semibold text-[#155E4B]">
-                    <MapPin className="h-4 w-4 text-[#C86D2D]" />
-                    {ORG_INFO.headquarters}
+                  <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-[#155E4B]">
+                    <span className="inline-flex items-center gap-1.5">
+                      <Calendar className="h-4 w-4 text-[#C86D2D]" />
+                      Founded January 5, 2024
+                    </span>
+                    <span className="inline-flex items-center gap-1.5">
+                      <Users className="h-4 w-4 text-[#C86D2D]" />
+                      700+ Individuals Reached
+                    </span>
                   </div>
-                  <p className="mt-1.5 text-sm text-[#0D2B24]/75">
-                    Operating across urban, peri-urban, and rural learning corridors in 9 Liberian
-                    counties.
+                  <p className="mt-2 text-sm text-[#0D2B24]/75">
+                    Reaching students, teachers, and other professionals through physical and
+                    virtual programs.
                   </p>
                 </div>
               </div>
@@ -136,7 +136,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Vision, Mission & Motto */}
+      {/* Vision, Mission & About REO-LIBERIA Statement */}
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-6 md:grid-cols-2">
@@ -163,126 +163,95 @@ export default function AboutPage() {
             </div>
           </div>
 
-          <div className="mt-6 rounded-3xl border border-[#E5DDD0] bg-[#F2EDE4]/70 px-8 py-7 text-center shadow-xs">
+          <div className="mt-6 rounded-3xl border border-[#E5DDD0] bg-[#F2EDE4]/70 px-8 py-8 text-center shadow-xs">
             <div className="mx-auto inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#C86D2D]/15 text-[#C86D2D]">
               <Quote className="h-5 w-5" />
             </div>
             <p className="mt-3 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#C86D2D]">
-              Motto
+              About REO-LIBERIA
             </p>
-            <p className="mt-2 font-serif text-2xl font-bold text-[#0D2B24] sm:text-3xl">
-              &ldquo;Serving to Get Prepared for the Worst&rdquo;
+            <p className="mx-auto mt-3 max-w-3xl font-serif text-xl font-bold leading-relaxed text-[#0D2B24] sm:text-2xl">
+              &ldquo;We take you from the space of abstract to the space of concrete, help ice your
+              prove then, excel potential to improve, and create the corridor for refinery
+              legacy.&rdquo;
             </p>
           </div>
         </div>
       </section>
 
-      {/* Core Values */}
+      {/* Objectives */}
       <section className="border-y border-[#E5DDD0] bg-[#F2EDE4]/60 py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#155E4B]">
-              Core Principles
+              Our Purpose
             </span>
-            <h2 className="mt-2 font-serif text-3xl font-bold text-[#0D2B24]">
-              What Guides Every Classroom &amp; Field Audit
-            </h2>
+            <h2 className="mt-2 font-serif text-3xl font-bold text-[#0D2B24]">Objectives</h2>
           </div>
 
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {CORE_VALUES.map((val) => {
-              const Icon = val.icon;
-              return (
-                <div
-                  key={val.title}
-                  className="rounded-2xl border border-[#E5DDD0] bg-white p-6"
-                >
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#E3F1EC] text-[#155E4B]">
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <h3 className="mt-4 font-serif text-lg font-bold text-[#0D2B24]">{val.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#0D2B24]/75">
-                    {val.description}
-                  </p>
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+            {OBJECTIVES.map((objective, index) => (
+              <div
+                key={objective}
+                className="flex flex-col rounded-2xl border border-[#E5DDD0] bg-white p-6 shadow-xs"
+              >
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#E3F1EC] font-mono text-sm font-bold text-[#155E4B]">
+                  0{index + 1}
                 </div>
-              );
-            })}
+                <p className="mt-4 font-serif text-base font-bold leading-snug text-[#0D2B24]">
+                  {objective}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* Journey Timeline & Stats */}
+      {/* Programs */}
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-7">
+          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div className="max-w-2xl">
               <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#C86D2D]">
-                Institutional Journey
+                Core Initiatives
               </span>
-              <h2 className="mt-2 font-serif text-3xl font-bold text-[#0D2B24]">
-                Growing From One Paynesville Classroom to Nine Counties
-              </h2>
-
-              <div className="mt-8 space-y-6 border-l-2 border-[#155E4B]/25 pl-6">
-                {MILESTONES.map((item) => (
-                  <div key={item.year} className="relative">
-                    <span className="absolute -left-[33px] top-1 flex h-4 w-4 items-center justify-center rounded-full border-2 border-[#155E4B] bg-[#FBF9F5]" />
-                    <span className="font-mono text-xs font-semibold text-[#C86D2D]">
-                      {item.year}
-                    </span>
-                    <h3 className="mt-1 font-serif text-xl font-bold text-[#0D2B24]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-[#0D2B24]/75">
-                      {item.detail}
-                    </p>
-                  </div>
-                ))}
-              </div>
+              <h2 className="mt-2 font-serif text-3xl font-bold text-[#0D2B24]">Our Programs</h2>
             </div>
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#155E4B] hover:underline"
+            >
+              <Award className="h-4 w-4 text-[#C86D2D]" />
+              Connect with REO-LIBERIA
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
 
-            <div className="lg:col-span-5">
-              <div className="rounded-3xl border border-[#E5DDD0] bg-white p-7 shadow-xs">
-                <h3 className="font-serif text-2xl font-bold text-[#0D2B24]">
-                  Snapshot of Impact
-                </h3>
-                <p className="mt-2 text-sm text-[#0D2B24]/75">
-                  Verified outputs tracked across REO-LIBERIA’s educational and M&amp;E portfolios.
-                </p>
-                <div className="mt-6 space-y-4">
-                  {IMPACT_STATS.map((stat) => (
-                    <div
-                      key={stat.label}
-                      className="flex items-center justify-between rounded-2xl bg-[#FBF9F5] px-4 py-3.5 border border-[#E5DDD0]"
-                    >
-                      <div>
-                        <p className="text-sm font-semibold text-[#0D2B24]">{stat.label}</p>
-                        <p className="text-xs text-[#0D2B24]/65">{stat.note}</p>
-                      </div>
-                      <span className="font-serif text-2xl font-bold text-[#155E4B]">
-                        {stat.value}
-                      </span>
+          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {PROGRAMS_LIST.map((program) => {
+              const Icon = program.icon;
+              return (
+                <div
+                  key={program.number}
+                  className="flex flex-col rounded-3xl border border-[#E5DDD0] bg-white p-7 shadow-xs transition hover:border-[#155E4B]/40"
+                >
+                  <div className="flex items-center justify-between">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#E3F1EC] text-[#155E4B]">
+                      <Icon className="h-5 w-5" />
                     </div>
-                  ))}
-                </div>
-                <div className="mt-6 rounded-2xl bg-[#E3F1EC] p-4 text-sm text-[#0D2B24]">
-                  <div className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#155E4B]" />
-                    <span>
-                      Looking to review our program methodologies or collaborate on an upcoming
-                      evaluation?
+                    <span className="font-mono text-xs font-semibold text-[#C86D2D]">
+                      Program {program.number}
                     </span>
                   </div>
-                  <Link
-                    to="/contact"
-                    className="mt-3 inline-flex items-center gap-1.5 font-semibold text-[#155E4B] hover:underline"
-                  >
-                    Connect with our team
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
+                  <h3 className="mt-5 font-serif text-xl font-bold leading-snug text-[#0D2B24]">
+                    {program.title}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-[#0D2B24]/80">
+                    {program.description}
+                  </p>
                 </div>
-              </div>
-            </div>
+              );
+            })}
           </div>
         </div>
       </section>
