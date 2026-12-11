@@ -19,18 +19,18 @@ export interface ProgramItem {
   featured?: boolean;
 }
 
-export interface LeaderProfile {
+export interface LeaderPhotoItem {
   id: string;
-  name: string;
-  role: string;
-  department: 'Executive Leadership' | 'Programs & M&E' | 'Advisory Board';
-  tenure: string;
-  location: string;
-  initials: string;
-  accentColor: string;
-  bio: string;
-  focusAreas: string[];
-  education: string;
+  image: string;
+  alt: string;
+  badge?: string;
+}
+
+export interface LeadershipStructureChart {
+  image: string;
+  alt: string;
+  title: string;
+  subtitle: string;
 }
 
 export interface MediaItem {
@@ -274,84 +274,54 @@ export const PROGRAMS: ProgramItem[] = [
   },
 ];
 
-export const LEADERSHIP_TEAM: LeaderProfile[] = [
+export const LEADERSHIP_STRUCTURE: LeadershipStructureChart = {
+  image: '/images/leaders/org-structure.jpeg',
+  alt: 'Revealers Educating Organization (REO-LIBERIA) official organizational structure chart',
+  title: 'Organizational Structure',
+  subtitle: 'Revealers Educating Organization (REO-LIBERIA) Governance & Leadership Hierarchy',
+};
+
+export const LEADERSHIP_PHOTOS: LeaderPhotoItem[] = [
   {
-    id: 'kollie-weah',
-    name: 'Dr. Emmanuel T. Kollie',
-    role: 'Executive Director & Co-Founder',
-    department: 'Executive Leadership',
-    tenure: 'Since 2018',
-    location: 'Paynesville, Monrovia',
-    initials: 'EK',
-    accentColor: 'bg-[#155E4B] text-white',
-    bio: 'An educational strategist and development practitioner with over 14 years leading youth empowerment and curriculum reform across West Africa. Dr. Kollie spearheaded the founding framework of CRITISAP to challenge passive learning and nurture independent Liberian thinkers.',
-    focusAreas: ['Strategic Vision', 'Constructivist Education', 'Institutional Partnerships'],
-    education: 'Ph.D. Educational Leadership & Policy; M.Ed. Curriculum Studies',
+    id: 'ceo',
+    image: '/images/leaders/ceo.jpg',
+    alt: 'REO-LIBERIA Founder and Chief Executive Officer',
+    badge: 'Founder / CEO',
   },
   {
-    id: 'johnson-flomo',
-    name: 'Hawa M. Johnson-Flomo',
-    role: 'Director of Monitoring, Evaluation & Learning',
-    department: 'Programs & M&E',
-    tenure: 'Since 2019',
-    location: 'Monrovia, Montserrado',
-    initials: 'HJ',
-    accentColor: 'bg-[#C86D2D] text-white',
-    bio: 'A quantitative and participatory evaluation specialist who oversees RIO Liberia’s national M&E practice. Hawa has directed 30+ baseline/endline evaluations and pioneered mobile Data Quality Assessment standards across nine counties.',
-    focusAreas: ['Results-Based Management', 'Mixed-Methods Research', 'Data Quality Audits'],
-    education: 'M.Sc. Applied Statistics & Development Economics, University of Liberia',
+    id: 'fs',
+    image: '/images/leaders/fs.jpg',
+    alt: 'REO-LIBERIA Leadership Member',
   },
   {
-    id: 'kpadeh-nyumah',
-    name: 'Samuel B. Kpadeh',
-    role: 'Head of CRITISAP & Youth Advancement',
-    department: 'Programs & M&E',
-    tenure: 'Since 2020',
-    location: 'Paynesville & Kakata',
-    initials: 'SK',
-    accentColor: 'bg-[#0D2B24] text-white',
-    bio: 'A celebrated debate coach and youth mentor, Samuel coordinates inter-school CRITISAP competitions, university mentor fellowships, and critical reasoning workshops across 48 partner secondary schools.',
-    focusAreas: ['CRITISAP Curriculum', 'Youth Debate & Rhetoric', 'School Partnerships'],
-    education: 'M.A. Public Policy & Youth Development',
+    id: 'leader-1',
+    image: '/images/leaders/leader-1.jpg',
+    alt: 'REO-LIBERIA Leadership Member',
   },
   {
-    id: 'sirleaf-dahn',
-    name: 'Patience N. Sirleaf-Dahn',
-    role: 'Director of Operations, Finance & Governance',
-    department: 'Executive Leadership',
-    tenure: 'Since 2018',
-    location: 'Monrovia, Montserrado',
-    initials: 'PS',
-    accentColor: 'bg-[#1B785F] text-white',
-    bio: 'Patience anchors RIO Liberia’s fiduciary integrity, donor compliance, and multi-county logistics. Under her stewardship, the organization maintains clean annual independent audits and transparent grant reporting.',
-    focusAreas: ['Grant Compliance', 'Fiduciary Transparency', 'County Field Operations'],
-    education: 'MBA Finance & Nonprofit Accounting; CPA (Liberia)',
+    id: 'leader-2',
+    image: '/images/leaders/leader-2.jpg',
+    alt: 'REO-LIBERIA Leadership Member',
   },
   {
-    id: 'togba-saydee',
-    name: 'Rev. Morris G. Togba',
-    role: 'Chair, Board of Advisors',
-    department: 'Advisory Board',
-    tenure: 'Since 2019',
-    location: 'Gbarnga, Bong County',
-    initials: 'MT',
-    accentColor: 'bg-[#8F4A1C] text-white',
-    bio: 'A veteran civic educator and community mediator in central Liberia, Rev. Togba advises RIO Liberia on rural school outreach, ethical governance, and inter-county stakeholder trust.',
-    focusAreas: ['Civic Ethics', 'Rural Outreach', 'Board Governance'],
-    education: 'M.Div. & B.A. Sociology, Cuttington University',
+    id: 'leader-3',
+    image: '/images/leaders/leader-3.jpg',
+    alt: 'REO-LIBERIA Leadership Member',
   },
   {
-    id: 'coleman-kroma',
-    name: 'Dr. Comfort V. Coleman',
-    role: 'Advisory Board Member — Research & Gender Equity',
-    department: 'Advisory Board',
-    tenure: 'Since 2021',
-    location: 'Monrovia & Diaspora Liaison',
-    initials: 'CC',
-    accentColor: 'bg-[#2C5E53] text-white',
-    bio: 'A higher-education researcher specializing in girls’ STEM retention and inclusive pedagogy across Mano River Union states. Dr. Coleman reviews RIO Liberia’s gender equity metrics and academic publications.',
-    focusAreas: ['Gender Inclusion', 'Academic Rigor', 'Regional Research'],
-    education: 'Ed.D. International & Comparative Education',
+    id: 'leader-5',
+    image: '/images/leaders/leader-5.jpg',
+    alt: 'REO-LIBERIA Leadership Member',
+  },
+  {
+    id: 'leader-6',
+    image: '/images/leaders/leader-6.jpg',
+    alt: 'REO-LIBERIA Leadership Member',
+  },
+  {
+    id: 'leader-7',
+    image: '/images/leaders/leader-7.jpg',
+    alt: 'REO-LIBERIA Leadership Member',
   },
 ];
 
