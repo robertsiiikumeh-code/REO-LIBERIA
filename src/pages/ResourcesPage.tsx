@@ -6,6 +6,7 @@ import {
   BookOpen,
   CheckCircle2,
   Download,
+  ExternalLink,
   FileText,
   HelpCircle,
   RotateCcw,
@@ -25,46 +26,8 @@ const CATEGORIES: Array<'All' | StudyResource['category']> = [
   'Career & Branding',
 ];
 
-function downloadStudyGuide(resource: StudyResource) {
-  const content = [
-    '============================================================',
-    'THE REVEALERS EDUCATING ORGANIZATION (REO-LIBERIA)',
-    '============================================================',
-    `Title:    ${resource.title}`,
-    `Category: ${resource.category}`,
-    `Format:   ${resource.pages}`,
-    '',
-    'OVERVIEW',
-    '------------------------------------------------------------',
-    resource.summary,
-    '',
-    'KEY MODULES & STUDY CHECKLIST',
-    '------------------------------------------------------------',
-    ...resource.highlights.map((item, idx) => `${idx + 1}. ${item}`),
-    '',
-    'JOIN OUR LIVE COHORTS & MENTORSHIP',
-    '------------------------------------------------------------',
-    'Headquarters: Police Academy Road, Paynesville, Monrovia, Liberia',
-    'Email:        info@reoliberia.org / programs@reoliberia.org',
-    'Phone:        0880347240 / 0778665382 / 0776171272',
-    'Facebook:     Revealers Educating Organization',
-    '============================================================',
-  ].join('\r\n');
-
-  const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = resource.filename;
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-  URL.revokeObjectURL(url);
-}
-
 export default function ResourcesPage() {
   const [selectedCategory, setSelectedCategory] = useState<'All' | StudyResource['category']>('All');
-  const [downloadedId, setDownloadedId] = useState<string | null>(null);
 
   // Interactive Quiz State
   const [questionIndex, setQuestionIndex] = useState(0);
@@ -78,12 +41,6 @@ export default function ResourcesPage() {
       : STUDY_RESOURCES.filter((r) => r.category === selectedCategory);
 
   const currentQuestion = QUIZ_QUESTIONS[questionIndex];
-
-  const handleDownload = (resource: StudyResource) => {
-    downloadStudyGuide(resource);
-    setDownloadedId(resource.id);
-    window.setTimeout(() => setDownloadedId((prev) => (prev === resource.id ? null : prev)), 2500);
-  };
 
   const handleSelectOption = (idx: number) => {
     if (selectedOption !== null) return;
@@ -195,25 +152,29 @@ export default function ResourcesPage() {
                   </ul>
                 </div>
 
-                <div className="mt-6 flex items-center justify-between gap-3 border-t border-[#E5DDD0] pt-4">
-                  <span className="font-mono text-[11px] text-[#0D2B24]/60">{resource.format}</span>
-                  <button
-                    type="button"
-                    onClick={() => handleDownload(resource)}
-                    className="inline-flex items-center gap-2 rounded-xl bg-[#155E4B] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#0D2B24]"
-                  >
-                    {downloadedId === resource.id ? (
-                      <>
-                        <CheckCircle2 className="h-4 w-4 text-[#E09F3E]" />
-                        Downloaded!
-                      </>
-                    ) : (
-                      <>
-                        <Download className="h-4 w-4" />
-                        Download Guide
-                      </>
-                    )}
-                  </button>
+                <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#E5DDD0] pt-4">
+                  <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#C86D2D]">
+                    {resource.format}
+                  </span>
+                  <div className="flex items-center gap-2">
+                    <a
+                      href={resource.pdfUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-[#E5DDD0] bg-[#FBF9F5] px-3.5 py-2.5 text-xs font-semibold text-[#0D2B24] transition hover:border-[#155E4B]/40 hover:bg-[#E3F1EC]"
+                    >
+                      <ExternalLink className="h-3.5 w-3.5 text-[#155E4B]" />
+                      Preview
+                    </a>
+                    <a
+                      href={resource.pdfUrl}
+                      download={resource.filename}
+                      className="inline-flex items-center gap-2 rounded-xl bg-[#155E4B] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#0D2B24]"
+                    >
+                      <Download className="h-4 w-4" />
+                      Download PDF
+                    </a>
+                  </div>
                 </div>
               </article>
             ))}

@@ -33,6 +33,7 @@ export interface StudyResource {
   summary: string;
   highlights: string[];
   filename: string;
+  pdfUrl: string;
 }
 
 export interface QuizQuestion {
@@ -213,61 +214,65 @@ export const STUDY_RESOURCES: StudyResource[] = [
     id: 'critisap-logic-handbook',
     title: 'CRITISAP Student Critical Thinking & Argumentation Guide',
     category: 'CRITISAP',
-    format: 'Study Pack (.txt)',
-    pages: '4 Core Modules',
+    format: 'PDF Document',
+    pages: '3 Pages',
     summary:
-      'Practical guide to identifying logical fallacies, structuring evidence-backed arguments, and preparing for inter-school debates.',
+      'A practical eight-stage analytical handbook for evaluating evidence, constructing sound academic arguments, diagnosing logical fallacies, and self-reviewing essays.',
     highlights: [
-      'Claim → Evidence → Reasoning (CER) framework',
-      '10 common logical fallacies with Liberian civic examples',
-      'Debate rebuttal checklist and rubric',
+      'The 8 Stages of CRITISAP Analysis (Clarify to Position)',
+      'Anatomy of a sound argument: Claim, Grounds, Warrant, Qualifier & Rebuttal',
+      'Logical fallacies diagnostic matrix & drafting self-review checklist',
     ],
-    filename: 'REO-LIBERIA-CRITISAP-Critical-Thinking-Guide.txt',
+    filename: 'REO-LIBERIA-CRITISAP-Critical-Thinking-Guide.pdf',
+    pdfUrl: `${BASE}resources/REO-LIBERIA-CRITISAP-Critical-Thinking-Guide.pdf`,
   },
   {
     id: 'wassce-exam-strategy',
     title: 'WASSCE / WAEC High-Score Revision & Time Management Pack',
     category: 'WASSCE/WAEC',
-    format: 'Study Pack (.txt)',
-    pages: 'Exam Strategy Sheet',
+    format: 'PDF Document',
+    pages: '4 Pages',
     summary:
-      'Structured weekly revision timetable, essay outlining templates, and past-question diagnostic checklist for WAEC candidates.',
+      'Structured syllabus mastery, phased countdown revision schedule, exam-hall pacing benchmarks, WAEC command word decoder, and weekly timetable template.',
     highlights: [
-      '4-week subject rotation study schedule',
-      'English comprehension & essay scoring rubric tips',
-      'Core math problem-solving verification steps',
+      'Four-Pillar WASSCE High-Score System & 12-week countdown schedule',
+      'Exam-hall time allocation protocols for Paper 1, Paper 2, English & Practicals',
+      'WAEC command words guide, weekly timetable & pre-exam readiness checklist',
     ],
-    filename: 'REO-LIBERIA-WASSCE-WAEC-Revision-Pack.txt',
+    filename: 'REO-LIBERIA-WASSCE-WAEC-Revision-Pack.pdf',
+    pdfUrl: `${BASE}resources/REO-LIBERIA-WASSCE-WAEC-Revision-Pack.pdf`,
   },
   {
     id: 'me-dqa-toolkit',
-    title: '2026 M&E Field Data Quality Assessment (DQA) Checklist',
+    title: 'M&E Field Data Quality Assessment (DQA) Checklist Package',
     category: 'M&E Brief',
-    format: 'Toolkit (.txt)',
-    pages: 'Field Protocol',
+    format: 'PDF Document',
+    pages: '4 Pages',
     summary:
-      'REO-LIBERIA’s concise field verification checklist for school surveys, ODK/KoboToolbox audits, and participatory PTA scorecards.',
+      'Standardized field MEL protocol for verifying program data validity, reliability, integrity, precision, and timeliness across implementing partner sites.',
     highlights: [
-      '5 pillars of Data Quality (Validity, Reliability, Precision, Integrity, Timeliness)',
-      '48-hour school feedback huddle agenda',
-      'Ethical youth interviewing guidelines',
+      'Verification Factor (VF) calculation & 95%–105% tolerance standard',
+      'Five-Dimension DQA Field Verification Checklist (V1–T2)',
+      'Source-to-Report Recount sheet & Corrective Action Plan (CAP) sign-off',
     ],
-    filename: 'REO-LIBERIA-ME-DQA-Field-Checklist.txt',
+    filename: 'REO-LIBERIA-ME-DQA-Checklist-Package.pdf',
+    pdfUrl: `${BASE}resources/REO-LIBERIA-ME-DQA-Checklist-Package.pdf`,
   },
   {
     id: 'pib-branding-guide',
-    title: 'Professional Image & Personal Branding (PIB) Starter Workbook',
+    title: 'Professional Image & Personal Branding (PIB) Starter Workbook Package',
     category: 'Career & Branding',
-    format: 'Workbook (.txt)',
-    pages: 'Career Toolkit',
+    format: 'PDF Document',
+    pages: '3 Pages',
     summary:
-      'Actionable exercises from our MPP/PIB online platform to help young professionals craft resumes, bios, and ethical digital identities.',
+      'Structured self-assessment and action planning workbook for defining your core value proposition, executive presence, communication standards, and digital reputation.',
     highlights: [
-      '60-second personal value pitch formula',
-      'LinkedIn & email professionalism checklist',
-      'Interview preparation & mentorship outreach script',
+      'Worksheet A: Brand Identity & 30-Second Positioning Pitch Canvas',
+      'Worksheet B: Executive Presence & Communication Audit',
+      'Digital brand hygiene checklist & 30-day implementation plan',
     ],
-    filename: 'REO-LIBERIA-Professional-Branding-Workbook.txt',
+    filename: 'REO-LIBERIA-PIB-Starter-Workbook.pdf',
+    pdfUrl: `${BASE}resources/REO-LIBERIA-PIB-Starter-Workbook.pdf`,
   },
 ];
 
