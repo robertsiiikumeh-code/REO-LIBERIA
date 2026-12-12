@@ -61,7 +61,7 @@ export default function AdminPortalPage() {
     } catch {
       return [];
     }
-  }, [unlocked]);
+  }, [unlocked, activeTab]);
 
   const inquiries = useMemo<StoredInquiry[]>(() => {
     try {
@@ -69,7 +69,7 @@ export default function AdminPortalPage() {
     } catch {
       return [];
     }
-  }, [unlocked]);
+  }, [unlocked, activeTab]);
 
   const subscribers = useMemo<string[]>(() => {
     try {
@@ -77,7 +77,7 @@ export default function AdminPortalPage() {
     } catch {
       return [];
     }
-  }, [unlocked]);
+  }, [unlocked, activeTab]);
 
   const analytics = useMemo(() => readAnalytics(), [unlocked, activeTab]);
 

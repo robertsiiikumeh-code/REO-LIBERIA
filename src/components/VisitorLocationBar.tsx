@@ -180,7 +180,7 @@ export default function VisitorLocationBar() {
       : null;
 
   return (
-    <div className="border-b border-white/10 bg-[#0D2B24] text-[#FBF9F5]">
+    <div className="border-b border-white/10 bg-[#0D2B24] pt-[env(safe-area-inset-top)] text-[#FBF9F5]">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-4 gap-y-1.5 px-4 py-2 text-xs sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
           <span className="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#E09F3E]">

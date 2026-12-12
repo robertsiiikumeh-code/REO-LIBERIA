@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "REO-LIBERIA: Dev Server (Live Web + Android Sync)",
+      "type": "shell",
+      "command": "npm run dev:app",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "REO-LIBERIA: Build & Sync Android App",
+      "type": "shell",
+      "command": "npm run android:sync",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "REO-LIBERIA: Typecheck & Lint",
+      "type": "shell",
+      "command": "npm run lint",
+      "problemMatcher": []
+    }
+  ]
+}

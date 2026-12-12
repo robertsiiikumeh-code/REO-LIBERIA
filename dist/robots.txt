@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://reo-liberia-website.robertsiiikumeh.workers.dev/sitemap.xml
+Sitemap: https://reo-liberia.vercel.app/sitemap.xml

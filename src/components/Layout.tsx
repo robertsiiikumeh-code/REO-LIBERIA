@@ -7,6 +7,7 @@ import VisitorLocationBar from './VisitorLocationBar';
 import InstallAppBanner from './InstallAppBanner';
 import FloatingQuickConnect from './FloatingQuickConnect';
 import { trackPageView } from '../utils/analytics';
+import { startLiveAppSync } from '../utils/liveSync';
 
 export default function Layout() {
   const { pathname } = useLocation();
@@ -14,6 +15,8 @@ export default function Layout() {
   useEffect(() => {
     trackPageView(pathname);
   }, [pathname]);
+
+  useEffect(() => startLiveAppSync(), []);
 
   return (
     <div className="flex min-h-screen flex-col bg-[#FBF9F5] text-[#0D2B24]">

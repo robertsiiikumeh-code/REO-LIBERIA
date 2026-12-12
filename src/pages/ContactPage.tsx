@@ -44,6 +44,7 @@ interface SubmissionRecord {
 }
 
 const STORAGE_KEY = 'reo_liberia_submissions_v1';
+const VALID_PROGRAM_IDS = new Set([...PROGRAMS.map((p) => p.id), 'wassce-tutorial', 'general']);
 
 function createRefId(): string {
   const num = Math.floor(1000 + Math.random() * 9000);
@@ -55,8 +56,7 @@ export default function ContactPage() {
   const initialProgram = searchParams.get('program') ?? '';
   const initialTab = searchParams.get('tab') === 'register' ? 'register' : 'inquiry';
 
-  const validProgramIds = new Set([...PROGRAMS.map((p) => p.id), 'wassce-tutorial', 'general']);
-  const safeInitialProgram = validProgramIds.has(initialProgram) ? initialProgram : 'critisap';
+  const safeInitialProgram = VALID_PROGRAM_IDS.has(initialProgram) ? initialProgram : 'critisap';
 
   const [mode, setMode] = useState<'inquiry' | 'register'>(initialTab);
   const [fullName, setFullName] = useState('');
@@ -78,7 +78,7 @@ export default function ContactPage() {
   });
 
   useEffect(() => {
-    if (initialProgram && validProgramIds.has(initialProgram)) {
+    if (initialProgram && VALID_PROGRAM_IDS.has(initialProgram)) {
       setProgramInterest(initialProgram);
       setLatestReceipt(null);
     }
