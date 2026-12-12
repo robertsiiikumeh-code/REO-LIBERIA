@@ -15,7 +15,7 @@ export default function NotFoundPage() {
           We couldn’t find that page
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-[#0D2B24]/75">
-          Use the links below to return to the RIO Liberia home page or browse our active programs
+          Use the links below to return to the REO-LIBERIA home page or browse our active programs
           including CRITISAP and Monitoring &amp; Evaluation.
         </p>
         <div className="mt-7 flex flex-wrap justify-center gap-3">

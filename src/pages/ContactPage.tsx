@@ -16,15 +16,18 @@ export default function ContactPage() {
   const [searchParams] = useSearchParams();
   const initialProgram = searchParams.get('program') ?? '';
 
+  const validProgramIds = new Set([...PROGRAMS.map((p) => p.id), 'general']);
+  const safeInitialProgram = validProgramIds.has(initialProgram) ? initialProgram : 'critisap';
+
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
   const [organization, setOrganization] = useState('');
-  const [programInterest, setProgramInterest] = useState(initialProgram || 'critisap');
+  const [programInterest, setProgramInterest] = useState(safeInitialProgram);
   const [message, setMessage] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
-    if (initialProgram) {
+    if (initialProgram && validProgramIds.has(initialProgram)) {
       setProgramInterest(initialProgram);
       setSubmitted(false);
     }
@@ -51,7 +54,7 @@ export default function ContactPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#C86D2D]">
-              Connect With RIO Liberia
+              Connect With REO-LIBERIA
             </span>
             <h1 className="mt-3 font-serif text-4xl font-bold leading-tight text-[#0D2B24] sm:text-5xl">
               Partner, Nominate Students, or Commission an Evaluation
@@ -186,7 +189,7 @@ export default function ContactPage() {
                       <CheckCircle2 className="h-8 w-8" />
                     </div>
                     <h2 className="mt-5 font-serif text-3xl font-bold text-[#0D2B24]">
-                      Message Received by RIO Liberia
+                      Message Received by REO-LIBERIA
                     </h2>
                     <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[#0D2B24]/75">
                       Thank you, <strong>{fullName}</strong>. Your inquiry regarding{' '}

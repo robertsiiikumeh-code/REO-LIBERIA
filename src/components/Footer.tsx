@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, MapPin, Phone, ArrowRight, CheckCircle2 } from 'lucide-react';
+import { Mail, MapPin, Phone, ArrowRight, CheckCircle2, Facebook } from 'lucide-react';
 import { BrandMark } from './Navbar';
 import { ORG_INFO, PROGRAMS } from '../data/organizationData';
 
@@ -37,9 +37,13 @@ export default function Footer() {
                   {ORG_INFO.email}
                 </a>
               </div>
-              <div className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-[#E09F3E]" />
+              <div className="flex items-start gap-2.5">
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#E09F3E]" />
                 <span>{ORG_INFO.phone}</span>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Facebook className="h-4 w-4 shrink-0 text-[#E09F3E]" />
+                <span>{ORG_INFO.facebook}</span>
               </div>
             </div>
           </div>
@@ -115,7 +119,7 @@ export default function Footer() {
             {subscribed ? (
               <div className="mt-4 flex items-center gap-2 rounded-xl border border-emerald-400/30 bg-emerald-900/50 px-3.5 py-3 text-sm text-emerald-100">
                 <CheckCircle2 className="h-4 w-4 shrink-0 text-[#E09F3E]" />
-                <span>Thank you — you’re subscribed to RIO Liberia updates.</span>
+                <span>Thank you — you’re subscribed to REO-LIBERIA updates.</span>
               </div>
             ) : (
               <form onSubmit={handleSubscribe} className="mt-4 space-y-2.5">

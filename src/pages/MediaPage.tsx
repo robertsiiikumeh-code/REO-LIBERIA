@@ -64,6 +64,12 @@ export default function MediaPage() {
   const closeArticle = () => setSearchParams({});
 
   useEffect(() => {
+    if (articleParam && !MEDIA_ITEMS.some((item) => item.id === articleParam)) {
+      setSearchParams({}, { replace: true });
+    }
+  }, [articleParam, setSearchParams]);
+
+  useEffect(() => {
     if (!activeArticle) return;
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
@@ -252,8 +258,12 @@ export default function MediaPage() {
           role="dialog"
           aria-modal="true"
           aria-labelledby="article-modal-title"
+          onClick={closeArticle}
         >
-          <div className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-[#E5DDD0] bg-[#FBF9F5] shadow-2xl">
+          <div
+            className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-[#E5DDD0] bg-[#FBF9F5] shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
             <div className="relative">
               <img
                 src={activeArticle.image}

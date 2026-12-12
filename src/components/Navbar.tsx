@@ -48,7 +48,7 @@ export function BrandMark({ light = false }: { light?: boolean }) {
             light ? 'text-white' : 'text-[#0D2B24]'
           }`}
         >
-          RIO Liberia
+          REO-LIBERIA
         </span>
         <span
           className={`block font-mono text-[10px] uppercase tracking-[0.16em] ${
@@ -72,7 +72,7 @@ export default function Navbar() {
           to="/"
           onClick={() => setMobileOpen(false)}
           className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#155E4B] rounded-xl"
-          aria-label="RIO Liberia Home"
+          aria-label="REO-LIBERIA Home"
         >
           <BrandMark />
         </Link>

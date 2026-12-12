@@ -12,6 +12,7 @@ import {
   Users,
 } from 'lucide-react';
 import { IMPACT_STATS, MEDIA_ITEMS, PROGRAMS } from '../data/organizationData';
+import IntroVideoPlayer from '../components/IntroVideoPlayer';
 
 export default function HomePage() {
   const flagshipPrograms = PROGRAMS.slice(0, 4);
@@ -108,6 +109,39 @@ export default function HomePage() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Introduction to REO-LIBERIA & Interactive Video Presentation */}
+      <section className="border-b border-[#E5DDD0] bg-white py-16 lg:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+            <div className="max-w-3xl">
+              <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#C86D2D]">
+                Introduction to REO-LIBERIA
+              </span>
+              <h2 className="mt-2 font-serif text-3xl font-bold text-[#0D2B24] sm:text-4xl">
+                Transforming Lives Through Education, Mentorship &amp; Critical Thinking
+              </h2>
+              <p className="mt-3 text-base leading-relaxed text-[#0D2B24]/80">
+                Founded on January 5, 2024, by few young educators and researchers, The Revealers
+                Educating Organization (<strong>REO-LIBERIA</strong>) has reached over 700
+                students, teachers, and professionals through physical and virtual programs. Watch
+                our interactive narrated introduction below.
+              </p>
+            </div>
+            <Link
+              to="/about"
+              className="inline-flex shrink-0 items-center gap-2 rounded-xl border border-[#0D2B24]/20 bg-[#FBF9F5] px-5 py-3 text-sm font-semibold text-[#0D2B24] transition hover:border-[#155E4B] hover:bg-[#E3F1EC]"
+            >
+              Read Full Story
+              <ArrowRight className="h-4 w-4 text-[#155E4B]" />
+            </Link>
+          </div>
+
+          <div className="mt-10">
+            <IntroVideoPlayer />
           </div>
         </div>
       </section>

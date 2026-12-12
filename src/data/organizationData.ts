@@ -50,16 +50,17 @@ export interface MediaItem {
 const BASE = import.meta.env.BASE_URL;
 
 export const ORG_INFO = {
-  name: 'RIO Liberia',
-  fullName: 'Resourceful Impact & Advancement Organization — Liberia',
-  tagline: 'Advancing Critical Thinking, Youth Leadership & Evidence-Based Impact Across Liberia.',
+  name: 'REO-LIBERIA',
+  fullName: 'The Revealers Educating Organization (REO-LIBERIA)',
+  tagline: 'Transforming Lives Through Education, Mentorship, Critical Thinking & Professional Branding.',
   headquarters: 'Paynesville / Monrovia, Montserrado County, Republic of Liberia',
   addressLine: 'Police Academy Road, Paynesville, Monrovia, Liberia',
-  email: 'info@rioliberia.org',
-  programsEmail: 'programs@rioliberia.org',
-  phone: '+231 77 000 4120',
+  email: 'info@reoliberia.org',
+  programsEmail: 'programs@reoliberia.org',
+  phone: '0880347240 / 0778665382 / 0776171272 / 0888620934 / 0881075249',
+  facebook: 'Revealers Educating Organization',
   hours: 'Monday – Friday, 8:30 AM – 5:00 PM GMT',
-  foundedYear: '2018',
+  foundedYear: '2024',
 };
 
 export const IMPACT_STATS = [
@@ -118,11 +119,11 @@ export const PROGRAMS: ProgramItem[] = [
     beneficiaries: '34 Development Programs, NGOs & School Networks',
     cadence: 'Continuous Field Data Cycles & Quarterly Impact Audits',
     image: `${BASE}images/monitoring-evaluation.jpg`,
-    imageAlt: 'RIO Liberia M&E specialists reviewing survey data with local school leaders',
+    imageAlt: 'REO-LIBERIA M&E specialists reviewing survey data with local school leaders',
     summary:
       'Our Monitoring & Evaluation practice equips educational institutions, NGOs, and community partners with rigorous baseline surveys, digital field data collection, and actionable learning dashboards.',
     overview:
-      'Development initiatives thrive when decisions are grounded in honest, high-resolution field evidence. RIO Liberia’s M&E unit designs comprehensive Results-Based Management (RBM) frameworks, logical frameworks, and participatory evaluation cycles that elevate local community voices alongside quantitative rigor.',
+      'Development initiatives thrive when decisions are grounded in honest, high-resolution field evidence. REO-LIBERIA’s M&E unit designs comprehensive Results-Based Management (RBM) frameworks, logical frameworks, and participatory evaluation cycles that elevate local community voices alongside quantitative rigor.',
     objectives: [
       'Design tailored Theory of Change, Logframe, and KPI tracking architectures for social-impact partners.',
       'Deploy mobile-first digital data collection (ODK / KoboToolbox) with strict Data Quality Assessments (DQA).',
@@ -359,14 +360,14 @@ export const MEDIA_ITEMS: MediaItem[] = [
     excerpt:
       'Findings from 34 partner evaluations reveal how participatory community scorecards and rapid digital feedback accelerate instructional improvements within one academic term.',
     body: [
-      'Traditional monitoring frameworks often extract survey data without returning usable insights to the schools and communities where data was collected. RIO Liberia’s 2026 Synthesis Brief documents a different model.',
+      'Traditional monitoring frameworks often extract survey data without returning usable insights to the schools and communities where data was collected. REO-LIBERIA’s 2026 Synthesis Brief documents a different model.',
       'By pairing mobile ODK data verification with 48-hour school feedback huddles, partner principals and PTAs were able to identify attendance bottlenecks and textbook gaps mid-semester rather than waiting for year-end reports.',
       'The brief outlines practical templates for Data Quality Assessments (DQA), ethical youth interviewing, and transparent indicator dashboards suitable for local NGOs and county education offices.',
     ],
   },
   {
     id: 'paynesville-hub-expansion',
-    title: 'RIO Liberia Opens Expanded Youth Research & Constructivist Learning Hub in Paynesville',
+    title: 'REO-LIBERIA Opens Expanded Youth Research & Constructivist Learning Hub in Paynesville',
     category: 'Press Release',
     programTag: 'Digital & Research Lab',
     date: 'September 12, 2026',
@@ -391,7 +392,7 @@ export const MEDIA_ITEMS: MediaItem[] = [
     readTime: '3 min read',
     location: 'Gbarnga & Ganta',
     image: `${BASE}images/leadership-team.jpg`,
-    imageAlt: 'RIO Liberia leadership and community partners planning county outreach',
+    imageAlt: 'REO-LIBERIA leadership and community partners planning county outreach',
     excerpt:
       'Principals, PTA mothers, youth representatives, and county coordinators co-created transparent 90-day improvement commitments across 16 rural schools.',
     body: [

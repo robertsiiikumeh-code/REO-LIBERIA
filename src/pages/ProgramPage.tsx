@@ -66,7 +66,7 @@ export default function ProgramPage() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#155E4B]/20 bg-white px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#155E4B]">
               <Layers className="h-3.5 w-3.5 text-[#C86D2D]" />
-              RIO Liberia Program Portfolio
+              REO-LIBERIA Program Portfolio
             </div>
             <h1 className="mt-4 font-serif text-4xl font-bold leading-tight text-[#0D2B24] sm:text-5xl">
               Programs Transforming Classrooms, Data Systems &amp; Communities
@@ -114,6 +114,8 @@ export default function ProgramPage() {
                 <button
                   key={cat}
                   type="button"
+                  role="tab"
+                  aria-selected={categoryFilter === cat}
                   onClick={() => setCategoryFilter(cat)}
                   className={`rounded-xl px-4 py-2 text-xs font-semibold transition sm:text-sm ${
                     categoryFilter === cat
