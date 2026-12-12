@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  base: '/REO-LIBERIA/',
+  base: process.env.GITHUB_ACTIONS ? '/REO-LIBERIA/' : '/',
   plugins: [react(), tailwindcss()],
 });

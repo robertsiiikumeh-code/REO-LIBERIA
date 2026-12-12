@@ -11,36 +11,23 @@ const NAV_ITEMS = [
   { label: 'Contact', to: '/contact' },
 ];
 
+const BASE = import.meta.env.BASE_URL;
+
 export function BrandMark({ light = false }: { light?: boolean }) {
   return (
     <div className="flex items-center gap-3">
       <div
-        className={`flex h-10 w-10 items-center justify-center rounded-xl border transition-colors ${
+        className={`flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full border bg-white p-0.5 transition-colors ${
           light
-            ? 'border-white/20 bg-white/10 text-white'
-            : 'border-[#155E4B]/20 bg-[#155E4B] text-white shadow-sm'
+            ? 'border-white/30 shadow-sm'
+            : 'border-[#155E4B]/20 shadow-sm'
         }`}
       >
-        <svg
-          viewBox="0 0 32 32"
-          fill="none"
-          className="h-6 w-6"
-          aria-hidden="true"
-        >
-          <path
-            d="M16 4L26 9.5V22.5L16 28L6 22.5V9.5L16 4Z"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinejoin="round"
-          />
-          <circle cx="16" cy="14" r="3.5" fill="#E09F3E" />
-          <path
-            d="M10.5 21.5C12 18.8 13.9 17.8 16 17.8C18.1 17.8 20 18.8 21.5 21.5"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-          />
-        </svg>
+        <img
+          src={`${BASE}images/logo.jpeg`}
+          alt="REO-LIBERIA Official Logo"
+          className="h-full w-full rounded-full object-contain"
+        />
       </div>
       <div className="leading-tight">
         <span

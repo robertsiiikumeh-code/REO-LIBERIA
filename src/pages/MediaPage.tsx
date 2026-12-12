@@ -13,7 +13,50 @@ const MEDIA_CATEGORIES: Array<'All' | MediaItem['category']> = [
 
 const BASE = import.meta.env.BASE_URL;
 
-const GALLERY_PHOTOS = [
+const GALLERY_PHOTOS: Array<{
+  src: string;
+  caption: string;
+  tag: string;
+  imageClassName?: string;
+}> = [
+  {
+    src: `${BASE}images/media/pic-1.jpeg`,
+    caption: 'Students and youth participants gathered for a REO-LIBERIA educational seminar',
+    tag: 'Youth Seminar',
+  },
+  {
+    src: `${BASE}images/media/pic-2.jpeg`,
+    caption: 'Partner school students participating in an interactive REO-LIBERIA learning session',
+    tag: 'Student Outreach',
+  },
+  {
+    src: `${BASE}images/media/pic-3.jpeg`,
+    caption: 'REO-LIBERIA facilitators and students celebrating after a community program',
+    tag: 'Community Event',
+  },
+  {
+    src: `${BASE}images/media/pic-4.jpeg`,
+    caption: 'REO-LIBERIA team members and facilitators at a Revealers Educating Organization showcase',
+    tag: 'REO Team',
+  },
+  {
+    src: `${BASE}images/media/pic-5.jpeg`,
+    caption: 'Young scholars smiling during a REO-LIBERIA school mentorship visit',
+    tag: 'School Outreach',
+    imageClassName: 'object-cover object-top',
+  },
+  {
+    src: `${BASE}images/media/pic-6.jpeg`,
+    caption: 'Students holding composition notebooks distributed during a REO-LIBERIA outreach drive',
+    tag: 'Learning Support',
+    imageClassName: 'object-cover object-top',
+  },
+  {
+    src: `${BASE}images/media/logo.jpeg`,
+    caption: 'Official Emblem — Revealers Educating Organization (REO-LIBERIA), Est. 2024',
+    tag: 'Official Brand',
+    imageClassName: 'object-contain bg-white p-3',
+  },
   {
     src: `${BASE}images/hero-critisap.jpg`,
     caption: 'CRITISAP Student Critical Thinking Seminar — Paynesville, Montserrado',
@@ -237,7 +280,7 @@ export default function MediaPage() {
                 <img
                   src={photo.src}
                   alt={photo.caption}
-                  className="aspect-[4/3] w-full object-cover"
+                  className={`aspect-[4/3] w-full ${photo.imageClassName ?? 'object-cover'}`}
                 />
                 <figcaption className="p-4">
                   <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#C86D2D]">
