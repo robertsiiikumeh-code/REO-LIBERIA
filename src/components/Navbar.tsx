@@ -152,7 +152,7 @@ export default function Navbar() {
           </Link>
 
           <Link
-            to="/contact?tab=register"
+            to="/register"
             className="inline-flex items-center gap-1.5 rounded-xl bg-[#0D2B24] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#155E4B]"
           >
             Register
@@ -221,7 +221,7 @@ export default function Navbar() {
               Support / Donate
             </Link>
             <Link
-              to="/contact?tab=register"
+              to="/register"
               onClick={() => setMobileOpen(false)}
               className="rounded-xl bg-[#155E4B] px-3 py-2.5 text-center text-sm font-semibold text-white"
             >

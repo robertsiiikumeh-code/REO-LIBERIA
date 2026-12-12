@@ -20,7 +20,8 @@ const STATIC_PAGES: SearchEntry[] = [
   { id: 'pg-resources', title: 'Resources & Practice Quiz', subtitle: 'Downloadable WASSCE/CRITISAP study packs & interactive quiz', category: 'Page', to: '/resources' },
   { id: 'pg-media', title: 'Media & Gallery', subtitle: 'Field stories, photo archive lightbox & video highlights', category: 'Page', to: '/media' },
   { id: 'pg-support', title: 'Support & Donate', subtitle: 'Giveaway Charity sponsorship tiers & Mobile Money', category: 'Page', to: '/support' },
-  { id: 'pg-contact', title: 'Contact & Registration', subtitle: 'Inquiries, school partnerships & student cohort enrollment', category: 'Page', to: '/contact' },
+  { id: 'pg-register', title: 'Course & Cohort Registration Form', subtitle: 'Standard student application form tracked via robertsiiikumeh@gmail.com', category: 'Page', to: '/register' },
+  { id: 'pg-contact', title: 'Contact & Inquiries', subtitle: 'Inquiries, school partnerships & direct contact lines', category: 'Page', to: '/contact' },
 ];
 
 export default function GlobalSearchModal({
