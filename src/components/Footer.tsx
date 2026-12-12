@@ -11,6 +11,17 @@ export default function Footer() {
   const handleSubscribe = (e: FormEvent) => {
     e.preventDefault();
     if (!email.trim() || !email.includes('@')) return;
+    try {
+      const existing = JSON.parse(localStorage.getItem('reo_newsletter_emails') || '[]') as string[];
+      if (!existing.includes(email.trim().toLowerCase())) {
+        localStorage.setItem(
+          'reo_newsletter_emails',
+          JSON.stringify([...existing, email.trim().toLowerCase()])
+        );
+      }
+    } catch {
+      // Storage unavailable
+    }
     setSubscribed(true);
     setEmail('');
   };
@@ -75,8 +86,18 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/resources" className="transition hover:text-white">
+                  Resources &amp; Quiz
+                </Link>
+              </li>
+              <li>
                 <Link to="/media" className="transition hover:text-white">
                   Media
+                </Link>
+              </li>
+              <li>
+                <Link to="/support" className="transition hover:text-white">
+                  Support / Donate
                 </Link>
               </li>
               <li>

@@ -6,6 +6,8 @@ import LeadershipPage from './pages/LeadershipPage';
 import ProgramPage from './pages/ProgramPage';
 import MediaPage from './pages/MediaPage';
 import ContactPage from './pages/ContactPage';
+import ResourcesPage from './pages/ResourcesPage';
+import SupportPage from './pages/SupportPage';
 import NotFoundPage from './pages/NotFoundPage';
 
 export default function App() {
@@ -19,7 +21,10 @@ export default function App() {
           <Route path="leadership" element={<LeadershipPage />} />
           <Route path="program" element={<ProgramPage />} />
           <Route path="programs" element={<Navigate to="/program" replace />} />
+          <Route path="resources" element={<ResourcesPage />} />
           <Route path="media" element={<MediaPage />} />
+          <Route path="support" element={<SupportPage />} />
+          <Route path="donate" element={<Navigate to="/support" replace />} />
           <Route path="contact" element={<ContactPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>

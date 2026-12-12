@@ -1,0 +1,23 @@
+{
+  "name": "REO-LIBERIA — Revealers Educating Organization",
+  "short_name": "REO-LIBERIA",
+  "description": "Advancing Critical Thinking, Youth Leadership, WASSCE Tutorials & Evidence-Based Impact in Liberia.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FBF9F5",
+  "theme_color": "#0D2B24",
+  "icons": [
+    {
+      "src": "images/logo.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "images/logo.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

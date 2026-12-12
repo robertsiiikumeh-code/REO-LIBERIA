@@ -13,6 +13,9 @@ import {
 } from 'lucide-react';
 import { IMPACT_STATS, MEDIA_ITEMS, PROGRAMS } from '../data/organizationData';
 import IntroVideoPlayer from '../components/IntroVideoPlayer';
+import LiberiaImpactMap from '../components/LiberiaImpactMap';
+import EventsSection from '../components/EventsSection';
+import TestimonialsCarousel from '../components/TestimonialsCarousel';
 
 export default function HomePage() {
   const flagshipPrograms = PROGRAMS.slice(0, 4);
@@ -317,8 +320,14 @@ export default function HomePage() {
               ))}
             </div>
           </div>
+
+          <LiberiaImpactMap />
         </div>
       </section>
+
+      <EventsSection />
+
+      <TestimonialsCarousel />
 
       {/* Latest Media & Dispatches */}
       <section className="py-16 lg:py-22">

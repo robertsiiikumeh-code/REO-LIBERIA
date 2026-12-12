@@ -3,6 +3,7 @@ import Navbar from './Navbar';
 import Footer from './Footer';
 import ScrollToTop from './ScrollToTop';
 import VisitorLocationBar from './VisitorLocationBar';
+import FloatingQuickConnect from './FloatingQuickConnect';
 
 export default function Layout() {
   return (
@@ -14,6 +15,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <Footer />
+      <FloatingQuickConnect />
     </div>
   );
 }
