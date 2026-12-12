@@ -110,7 +110,7 @@ export default function AboutPage() {
             <div className="lg:col-span-5">
               <div className="overflow-hidden rounded-3xl border border-[#E5DDD0] bg-white shadow-lg">
                 <img
-                  src="/images/community-impact.jpg"
+                  src={`${import.meta.env.BASE_URL}images/community-impact.jpg`}
                   alt="REO-LIBERIA educational mentorship and student empowerment"
                   className="aspect-[4/3] w-full object-cover"
                 />

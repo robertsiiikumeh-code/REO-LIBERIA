@@ -47,6 +47,8 @@ export interface MediaItem {
   body: string[];
 }
 
+const BASE = import.meta.env.BASE_URL;
+
 export const ORG_INFO = {
   name: 'RIO Liberia',
   fullName: 'Resourceful Impact & Advancement Organization — Liberia',
@@ -79,7 +81,7 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Montserrado, Margibi, Bong, Grand Bassa & Nimba',
     beneficiaries: '4,800+ Secondary & Early-University Students',
     cadence: 'Intensive 4-Week Cycles & Inter-School Championships',
-    image: '/images/hero-critisap.jpg',
+    image: `${BASE}images/hero-critisap.jpg`,
     imageAlt: 'Liberian students collaborating in a CRITISAP critical thinking seminar',
     summary:
       'CRITISAP strengthens students’ analytical reasoning, constructivist problem-solving, and creative civic expression through intensive mentorship, structured debate, and real-world community challenge labs.',
@@ -115,7 +117,7 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Nationwide (9 Counties)',
     beneficiaries: '34 Development Programs, NGOs & School Networks',
     cadence: 'Continuous Field Data Cycles & Quarterly Impact Audits',
-    image: '/images/monitoring-evaluation.jpg',
+    image: `${BASE}images/monitoring-evaluation.jpg`,
     imageAlt: 'RIO Liberia M&E specialists reviewing survey data with local school leaders',
     summary:
       'Our Monitoring & Evaluation practice equips educational institutions, NGOs, and community partners with rigorous baseline surveys, digital field data collection, and actionable learning dashboards.',
@@ -151,7 +153,7 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Montserrado, Bong & Lofa',
     beneficiaries: '920 Young Civic Fellows',
     cadence: '12-Week Fellowship & Community Action Micro-Projects',
-    image: '/images/leadership-team.jpg',
+    image: `${BASE}images/leadership-team.jpg`,
     imageAlt: 'Young civic leaders in a collaborative strategy dialogue in Monrovia',
     summary:
       'YCLA bridges youth ambition and public accountability through applied governance workshops, ethical decision-making seminars, and supervised community action projects.',
@@ -184,7 +186,7 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Montserrado, Margibi & Grand Bassa',
     beneficiaries: '640+ Classroom Educators & Principals',
     cadence: 'Term-Break Intensives & In-Class Peer Coaching',
-    image: '/images/community-impact.jpg',
+    image: `${BASE}images/community-impact.jpg`,
     imageAlt: 'Educator guiding youth in a sunlit constructivist learning hub',
     summary:
       'Working hand-in-hand with CRITISAP, CEI trains classroom teachers in constructivist pedagogy, formative assessment, and critical-thinking lesson design.',
@@ -217,7 +219,7 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Paynesville, Monrovia & Kakata',
     beneficiaries: '1,150+ Youth & First-Year Scholars',
     cadence: '8-Week Modular Labs & Applied Capstone Research',
-    image: '/images/community-impact.jpg',
+    image: `${BASE}images/community-impact.jpg`,
     imageAlt: 'Liberian youth practicing digital research and data literacy on laptops',
     summary:
       'DRLL builds foundational digital fluency, source verification, and beginner data analysis skills so Liberian youth can thrive in modern academic and workplace ecosystems.',
@@ -250,7 +252,7 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Bong, Nimba, Grand Bassa & Rivercess',
     beneficiaries: '38 Rural & Peri-Urban Communities',
     cadence: 'Quarterly Town Halls & Participatory Scorecards',
-    image: '/images/monitoring-evaluation.jpg',
+    image: `${BASE}images/monitoring-evaluation.jpg`,
     imageAlt: 'Community elders and educators reviewing governance priorities outdoors',
     summary:
       'CRGI connects school governance committees, local leaders, and youth groups to monitor local service delivery and foster resilient, inclusive community planning.',
@@ -275,7 +277,7 @@ export const PROGRAMS: ProgramItem[] = [
 ];
 
 export const LEADERSHIP_STRUCTURE: LeadershipStructureChart = {
-  image: '/images/leaders/org-structure.jpeg',
+  image: `${BASE}images/leaders/org-structure.jpeg`,
   alt: 'Revealers Educating Organization (REO-LIBERIA) official organizational structure chart',
   title: 'Organizational Structure',
   subtitle: 'Revealers Educating Organization (REO-LIBERIA) Governance & Leadership Hierarchy',
@@ -284,43 +286,43 @@ export const LEADERSHIP_STRUCTURE: LeadershipStructureChart = {
 export const LEADERSHIP_PHOTOS: LeaderPhotoItem[] = [
   {
     id: 'ceo',
-    image: '/images/leaders/ceo.jpg',
+    image: `${BASE}images/leaders/ceo.jpg`,
     alt: 'REO-LIBERIA Founder and Chief Executive Officer',
     badge: 'Founder / CEO',
   },
   {
     id: 'fs',
-    image: '/images/leaders/fs.jpg',
+    image: `${BASE}images/leaders/fs.jpg`,
     alt: 'REO-LIBERIA Leadership Member',
   },
   {
     id: 'leader-1',
-    image: '/images/leaders/leader-1.jpg',
+    image: `${BASE}images/leaders/leader-1.jpg`,
     alt: 'REO-LIBERIA Leadership Member',
   },
   {
     id: 'leader-2',
-    image: '/images/leaders/leader-2.jpg',
+    image: `${BASE}images/leaders/leader-2.jpg`,
     alt: 'REO-LIBERIA Leadership Member',
   },
   {
     id: 'leader-3',
-    image: '/images/leaders/leader-3.jpg',
+    image: `${BASE}images/leaders/leader-3.jpg`,
     alt: 'REO-LIBERIA Leadership Member',
   },
   {
     id: 'leader-5',
-    image: '/images/leaders/leader-5.jpg',
+    image: `${BASE}images/leaders/leader-5.jpg`,
     alt: 'REO-LIBERIA Leadership Member',
   },
   {
     id: 'leader-6',
-    image: '/images/leaders/leader-6.jpg',
+    image: `${BASE}images/leaders/leader-6.jpg`,
     alt: 'REO-LIBERIA Leadership Member',
   },
   {
     id: 'leader-7',
-    image: '/images/leaders/leader-7.jpg',
+    image: `${BASE}images/leaders/leader-7.jpg`,
     alt: 'REO-LIBERIA Leadership Member',
   },
 ];
@@ -334,7 +336,7 @@ export const MEDIA_ITEMS: MediaItem[] = [
     date: 'November 18, 2026',
     readTime: '4 min read',
     location: 'Paynesville & Kakata',
-    image: '/images/hero-critisap.jpg',
+    image: `${BASE}images/hero-critisap.jpg`,
     imageAlt: 'Students debating and collaborating at the CRITISAP showcase',
     excerpt:
       'Secondary scholars from 24 schools presented evidence-based solutions on urban drainage, digital literacy, and school governance during the four-week advancement finals.',
@@ -352,7 +354,7 @@ export const MEDIA_ITEMS: MediaItem[] = [
     date: 'October 29, 2026',
     readTime: '6 min read',
     location: 'Nationwide (9 Counties)',
-    image: '/images/monitoring-evaluation.jpg',
+    image: `${BASE}images/monitoring-evaluation.jpg`,
     imageAlt: 'M&E specialists validating tablet survey metrics with local principals',
     excerpt:
       'Findings from 34 partner evaluations reveal how participatory community scorecards and rapid digital feedback accelerate instructional improvements within one academic term.',
@@ -370,7 +372,7 @@ export const MEDIA_ITEMS: MediaItem[] = [
     date: 'September 12, 2026',
     readTime: '3 min read',
     location: 'Paynesville, Montserrado',
-    image: '/images/community-impact.jpg',
+    image: `${BASE}images/community-impact.jpg`,
     imageAlt: 'Students working with laptops and science models inside the Paynesville hub',
     excerpt:
       'The solar-supported learning space provides weekend access to research mentorship, debate practice rooms, and offline digital libraries for neighboring public schools.',
@@ -388,7 +390,7 @@ export const MEDIA_ITEMS: MediaItem[] = [
     date: 'August 04, 2026',
     readTime: '3 min read',
     location: 'Gbarnga & Ganta',
-    image: '/images/leadership-team.jpg',
+    image: `${BASE}images/leadership-team.jpg`,
     imageAlt: 'RIO Liberia leadership and community partners planning county outreach',
     excerpt:
       'Principals, PTA mothers, youth representatives, and county coordinators co-created transparent 90-day improvement commitments across 16 rural schools.',

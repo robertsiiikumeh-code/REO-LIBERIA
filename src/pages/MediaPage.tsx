@@ -11,24 +11,26 @@ const MEDIA_CATEGORIES: Array<'All' | MediaItem['category']> = [
   'Photo Dispatch',
 ];
 
+const BASE = import.meta.env.BASE_URL;
+
 const GALLERY_PHOTOS = [
   {
-    src: '/images/hero-critisap.jpg',
+    src: `${BASE}images/hero-critisap.jpg`,
     caption: 'CRITISAP Student Critical Thinking Seminar — Paynesville, Montserrado',
     tag: 'CRITISAP',
   },
   {
-    src: '/images/monitoring-evaluation.jpg',
+    src: `${BASE}images/monitoring-evaluation.jpg`,
     caption: 'Field M&E Consultation with School Principals — Bong & Margibi Corridor',
     tag: 'Monitoring & Evaluation',
   },
   {
-    src: '/images/community-impact.jpg',
+    src: `${BASE}images/community-impact.jpg`,
     caption: 'Youth Digital & Applied Research Lab — Monrovia Learning Hub',
     tag: 'Digital Literacy',
   },
   {
-    src: '/images/leadership-team.jpg',
+    src: `${BASE}images/leadership-team.jpg`,
     caption: 'Quarterly Strategic Planning & Governance Review — Monrovia HQ',
     tag: 'Leadership',
   },
