@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">REO-LIBERIA</string>
+    <string name="title_activity_main">REO-LIBERIA</string>
+    <string name="package_name">org.reoliberia.app</string>
+    <string name="custom_url_scheme">org.reoliberia.app</string>
+</resources>

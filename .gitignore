@@ -5,3 +5,7 @@ tsconfig.app.tsbuildinfo
 .env.local
 .DS_Store
 Thumbs.db
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
