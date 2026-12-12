@@ -1,8 +1,9 @@
 import { useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, MapPin, Phone, ArrowRight, CheckCircle2, Facebook } from 'lucide-react';
+import { Mail, MapPin, Phone, ArrowRight, CheckCircle2, Facebook, Smartphone } from 'lucide-react';
 import { BrandMark } from './Navbar';
 import { ORG_INFO, PROGRAMS } from '../data/organizationData';
+import { ANDROID_APK_DOWNLOAD_URL } from './InstallAppBanner';
 
 export default function Footer() {
   const [email, setEmail] = useState('');
@@ -56,6 +57,15 @@ export default function Footer() {
                 <Facebook className="h-4 w-4 shrink-0 text-[#E09F3E]" />
                 <span>{ORG_INFO.facebook}</span>
               </div>
+            </div>
+            <div className="mt-6">
+              <a
+                href={ANDROID_APK_DOWNLOAD_URL}
+                className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-4 py-2.5 text-xs font-semibold text-white transition hover:border-[#E09F3E] hover:bg-[#155E4B]"
+              >
+                <Smartphone className="h-4 w-4 text-[#E09F3E]" />
+                Download Android App (.apk)
+              </a>
             </div>
           </div>
 

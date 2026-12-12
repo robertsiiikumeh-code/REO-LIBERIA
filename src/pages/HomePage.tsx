@@ -6,8 +6,10 @@ import {
   BookOpen,
   CheckCircle2,
   Compass,
+  Download,
   MapPin,
   ShieldCheck,
+  Smartphone,
   Sparkles,
   Users,
 } from 'lucide-react';
@@ -16,6 +18,7 @@ import IntroVideoPlayer from '../components/IntroVideoPlayer';
 import LiberiaImpactMap from '../components/LiberiaImpactMap';
 import EventsSection from '../components/EventsSection';
 import TestimonialsCarousel from '../components/TestimonialsCarousel';
+import { ANDROID_APK_DOWNLOAD_URL } from '../components/InstallAppBanner';
 
 export default function HomePage() {
   const flagshipPrograms = PROGRAMS.slice(0, 4);
@@ -60,6 +63,13 @@ export default function HomePage() {
                   Discover CRITISAP
                   <ArrowUpRight className="h-4 w-4" />
                 </Link>
+                <a
+                  href={ANDROID_APK_DOWNLOAD_URL}
+                  className="inline-flex items-center gap-2 rounded-xl border border-[#155E4B]/30 bg-[#E3F1EC] px-5 py-3.5 text-sm font-semibold text-[#155E4B] transition hover:bg-[#155E4B] hover:text-white"
+                >
+                  <Smartphone className="h-4 w-4" />
+                  Download Android App
+                </a>
               </div>
 
               <div className="mt-10 grid grid-cols-3 gap-4 border-t border-[#E5DDD0] pt-7">
@@ -418,6 +428,13 @@ export default function HomePage() {
               <CheckCircle2 className="h-4 w-4 text-[#155E4B]" />
               Browse Program Catalog
             </Link>
+            <a
+              href={ANDROID_APK_DOWNLOAD_URL}
+              className="inline-flex items-center gap-2 rounded-xl bg-[#0D2B24] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#C86D2D]"
+            >
+              <Download className="h-4 w-4 text-[#E09F3E]" />
+              Download Android App (.apk)
+            </a>
           </div>
         </div>
       </section>

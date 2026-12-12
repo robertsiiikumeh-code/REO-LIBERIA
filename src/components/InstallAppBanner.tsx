@@ -7,6 +7,8 @@ interface BeforeInstallPromptEvent extends Event {
 }
 
 const DISMISS_KEY = 'reo_install_banner_dismissed_v1';
+export const ANDROID_APK_DOWNLOAD_URL =
+  'https://github.com/robertsiiikumeh-code/REO-LIBERIA/releases/latest/download/REO-LIBERIA.apk';
 
 export default function InstallAppBanner() {
   const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
@@ -88,6 +90,12 @@ export default function InstallAppBanner() {
             <Download className="h-3.5 w-3.5 text-[#E09F3E]" />
             Install App
           </button>
+          <a
+            href={ANDROID_APK_DOWNLOAD_URL}
+            className="inline-flex items-center gap-1 rounded-lg border border-[#155E4B]/30 bg-white px-3 py-1.5 font-semibold text-[#155E4B] transition hover:bg-[#0D2B24] hover:text-white"
+          >
+            Download APK
+          </a>
           <button
             type="button"
             onClick={handleDismiss}

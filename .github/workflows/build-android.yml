@@ -9,7 +9,11 @@ on:
       - 'src/**'
       - 'public/**'
       - 'package.json'
+      - '.github/workflows/build-android.yml'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build-android:
@@ -45,9 +49,25 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug
 
-      - name: Upload REO-LIBERIA Android APK
+      - name: Prepare REO-LIBERIA.apk
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk REO-LIBERIA.apk
+
+      - name: Upload REO-LIBERIA Android APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: REO-LIBERIA-Android-APK
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: REO-LIBERIA.apk
           retention-days: 30
+
+      - name: Publish public GitHub Release for 1-click APK download
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view android-latest >/dev/null 2>&1; then
+            gh release upload android-latest REO-LIBERIA.apk --clobber
+          else
+            gh release create android-latest REO-LIBERIA.apk \
+              --title "REO-LIBERIA Android App (Latest)" \
+              --notes "Official REO-LIBERIA Android App connected live to https://reo-liberia.vercel.app/. Download REO-LIBERIA.apk and tap to install on Android." \
+              --latest
+          fi
