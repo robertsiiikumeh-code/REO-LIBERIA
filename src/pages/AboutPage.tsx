@@ -109,11 +109,18 @@ export default function AboutPage() {
 
             <div className="lg:col-span-5">
               <div className="overflow-hidden rounded-3xl border border-[#E5DDD0] bg-white shadow-lg">
-                <img
-                  src={`${import.meta.env.BASE_URL}images/community-impact.jpg`}
-                  alt="REO-LIBERIA educational mentorship and student empowerment"
-                  className="aspect-[4/3] w-full object-cover"
-                />
+                <div className="relative">
+                  <img
+                    src={`${import.meta.env.BASE_URL}images/ceo-sam-wehye.jpg`}
+                    alt="CEO Sam W. Wehye — REO-LIBERIA"
+                    className="aspect-[4/3] w-full object-cover object-top"
+                  />
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0D2B24]/90 via-[#0D2B24]/50 to-transparent px-5 pb-4 pt-10">
+                    <p className="font-serif text-lg font-bold tracking-tight text-white">
+                      CEO Sam W. Wehye
+                    </p>
+                  </div>
+                </div>
                 <div className="border-t border-[#E5DDD0] bg-white p-5">
                   <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-[#155E4B]">
                     <span className="inline-flex items-center gap-1.5">
