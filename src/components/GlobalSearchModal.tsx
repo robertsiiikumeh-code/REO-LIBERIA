@@ -21,6 +21,8 @@ const STATIC_PAGES: SearchEntry[] = [
   { id: 'pg-media', title: 'Media & Gallery', subtitle: 'Field stories, photo archive lightbox & video highlights', category: 'Page', to: '/media' },
   { id: 'pg-support', title: 'Support & Donate', subtitle: 'Giveaway Charity sponsorship tiers & Mobile Money', category: 'Page', to: '/support' },
   { id: 'pg-register', title: 'Course & Cohort Registration Form', subtitle: 'Standard student application form tracked via robertsiiikumeh@gmail.com', category: 'Page', to: '/register' },
+  { id: 'pg-verify', title: 'Verify Certificate', subtitle: 'Authenticate REO-LIBERIA CRITISAP, WASSCE & Educator certificates', category: 'Page', to: '/verify' },
+  { id: 'pg-admin', title: 'Admin Operations Portal', subtitle: 'Protected applicant tracker, CSV export & site analytics', category: 'Page', to: '/admin' },
   { id: 'pg-contact', title: 'Contact & Inquiries', subtitle: 'Inquiries, school partnerships & direct contact lines', category: 'Page', to: '/contact' },
 ];
 

@@ -17,6 +17,7 @@ import {
   STUDY_RESOURCES,
   type StudyResource,
 } from '../data/featuresData';
+import { trackPdfDownload } from '../utils/analytics';
 
 const CATEGORIES: Array<'All' | StudyResource['category']> = [
   'All',
@@ -169,6 +170,7 @@ export default function ResourcesPage() {
                     <a
                       href={resource.pdfUrl}
                       download={resource.filename}
+                      onClick={() => trackPdfDownload(resource.title)}
                       className="inline-flex items-center gap-2 rounded-xl bg-[#155E4B] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#0D2B24]"
                     >
                       <Download className="h-4 w-4" />

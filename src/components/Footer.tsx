@@ -174,11 +174,14 @@ export default function Footer() {
             Educational Impact Organization — Republic of Liberia.
           </p>
           <div className="flex flex-wrap gap-5">
-            <Link to="/about" className="hover:text-white">
-              Transparency &amp; Ethics
+            <Link to="/verify" className="hover:text-white">
+              Verify Certificate
             </Link>
-            <Link to="/program?selected=monitoring-evaluation" className="hover:text-white">
-              M&amp;E Standards
+            <Link to="/register" className="hover:text-white">
+              Course Registration
+            </Link>
+            <Link to="/admin" className="hover:text-white">
+              Admin Portal
             </Link>
             <Link to="/contact" className="hover:text-white">
               Safeguarding &amp; Contact

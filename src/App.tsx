@@ -9,6 +9,8 @@ import ContactPage from './pages/ContactPage';
 import ResourcesPage from './pages/ResourcesPage';
 import SupportPage from './pages/SupportPage';
 import RegisterPage from './pages/RegisterPage';
+import VerifyCertificatePage from './pages/VerifyCertificatePage';
+import AdminPortalPage from './pages/AdminPortalPage';
 import NotFoundPage from './pages/NotFoundPage';
 
 export default function App() {
@@ -27,6 +29,8 @@ export default function App() {
           <Route path="support" element={<SupportPage />} />
           <Route path="donate" element={<Navigate to="/support" replace />} />
           <Route path="register" element={<RegisterPage />} />
+          <Route path="verify" element={<VerifyCertificatePage />} />
+          <Route path="admin" element={<AdminPortalPage />} />
           <Route path="contact" element={<ContactPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
