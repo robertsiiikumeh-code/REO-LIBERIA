@@ -21,10 +21,11 @@ import { trackPdfDownload } from '../utils/analytics';
 
 const CATEGORIES: Array<'All' | StudyResource['category']> = [
   'All',
-  'CRITISAP',
   'WASSCE/WAEC',
-  'M&E Brief',
-  'Career & Branding',
+  'CRITISAP',
+  'CEMP',
+  'Giveaway Charity',
+  'MPP / PIB',
 ];
 
 export default function ResourcesPage() {
@@ -81,8 +82,9 @@ export default function ResourcesPage() {
               Resources, Study Packs &amp; Practice Quiz
             </h1>
             <p className="mt-4 text-base leading-relaxed text-[#0D2B24]/80 sm:text-lg">
-              Download free CRITISAP guides, WASSCE/WAEC revision packs, and M&amp;E toolkits, then
-              test your analytical reasoning with our interactive 5-question practice challenge.
+              Explore program resources and free study packs across our WASSCE/WAEC Tutorial
+              Program, CRITISAP, CEMP, Giveaway Charity Program, and MPP through PIB—then test
+              your analytical reasoning with our interactive 5-question practice challenge.
             </p>
           </div>
         </div>
@@ -158,24 +160,45 @@ export default function ResourcesPage() {
                     {resource.format}
                   </span>
                   <div className="flex items-center gap-2">
-                    <a
-                      href={resource.pdfUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-xl border border-[#E5DDD0] bg-[#FBF9F5] px-3.5 py-2.5 text-xs font-semibold text-[#0D2B24] transition hover:border-[#155E4B]/40 hover:bg-[#E3F1EC]"
-                    >
-                      <ExternalLink className="h-3.5 w-3.5 text-[#155E4B]" />
-                      Preview
-                    </a>
-                    <a
-                      href={resource.pdfUrl}
-                      download={resource.filename}
-                      onClick={() => trackPdfDownload(resource.title)}
-                      className="inline-flex items-center gap-2 rounded-xl bg-[#155E4B] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#0D2B24]"
-                    >
-                      <Download className="h-4 w-4" />
-                      Download PDF
-                    </a>
+                    {resource.pdfUrl && resource.filename ? (
+                      <>
+                        <a
+                          href={resource.pdfUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 rounded-xl border border-[#E5DDD0] bg-[#FBF9F5] px-3.5 py-2.5 text-xs font-semibold text-[#0D2B24] transition hover:border-[#155E4B]/40 hover:bg-[#E3F1EC]"
+                        >
+                          <ExternalLink className="h-3.5 w-3.5 text-[#155E4B]" />
+                          Preview
+                        </a>
+                        <a
+                          href={resource.pdfUrl}
+                          download={resource.filename}
+                          onClick={() => trackPdfDownload(resource.title)}
+                          className="inline-flex items-center gap-2 rounded-xl bg-[#155E4B] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#0D2B24]"
+                        >
+                          <Download className="h-4 w-4" />
+                          Download PDF
+                        </a>
+                      </>
+                    ) : (
+                      <>
+                        <Link
+                          to={`/program?selected=${resource.programId}`}
+                          className="inline-flex items-center gap-1.5 rounded-xl border border-[#E5DDD0] bg-[#FBF9F5] px-3.5 py-2.5 text-xs font-semibold text-[#0D2B24] transition hover:border-[#155E4B]/40 hover:bg-[#E3F1EC]"
+                        >
+                          Program Details
+                          <ArrowRight className="h-3.5 w-3.5 text-[#155E4B]" />
+                        </Link>
+                        <Link
+                          to={`/contact?program=${resource.programId}`}
+                          className="inline-flex items-center gap-2 rounded-xl bg-[#155E4B] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#0D2B24]"
+                        >
+                          Get Involved
+                          <ArrowRight className="h-4 w-4" />
+                        </Link>
+                      </>
+                    )}
                   </div>
                 </div>
               </article>

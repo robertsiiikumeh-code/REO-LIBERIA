@@ -21,7 +21,7 @@ import TestimonialsCarousel from '../components/TestimonialsCarousel';
 import { ANDROID_APK_DOWNLOAD_URL } from '../components/InstallAppBanner';
 
 export default function HomePage() {
-  const flagshipPrograms = PROGRAMS.slice(0, 4);
+  const flagshipPrograms = PROGRAMS;
   const latestMedia = MEDIA_ITEMS.slice(0, 3);
 
   return (

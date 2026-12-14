@@ -26,14 +26,15 @@ export interface UpcomingEvent {
 
 export interface StudyResource {
   id: string;
+  programId: string;
   title: string;
-  category: 'CRITISAP' | 'WASSCE/WAEC' | 'M&E Brief' | 'Career & Branding';
+  category: 'WASSCE/WAEC' | 'CRITISAP' | 'CEMP' | 'Giveaway Charity' | 'MPP / PIB';
   format: string;
   pages: string;
   summary: string;
   highlights: string[];
-  filename: string;
-  pdfUrl: string;
+  filename?: string;
+  pdfUrl?: string;
 }
 
 export interface QuizQuestion {
@@ -75,8 +76,8 @@ export const COUNTY_IMPACTS: CountyImpact[] = [
     students: 1950,
     schools: 24,
     evaluations: 12,
-    programs: ['CRITISAP', 'WASSCE/WAEC Tutorials', 'DRLL', 'CEMP'],
-    highlight: 'Headquarters hub hosting weekend CRITISAP debate clinics, WASSCE prep, and our youth research lab.',
+    programs: ['WASSCE/WAEC', 'CRITISAP', 'CEMP', 'MPP / PIB'],
+    highlight: 'Headquarters hub hosting weekend CRITISAP debate clinics, WASSCE/WAEC tutorials, and CEMP mentorship.',
     cx: 138,
     cy: 175,
   },
@@ -87,8 +88,8 @@ export const COUNTY_IMPACTS: CountyImpact[] = [
     students: 780,
     schools: 11,
     evaluations: 5,
-    programs: ['CRITISAP', 'CEI', 'M&E'],
-    highlight: 'Kakata secondary school corridor participating in inter-school critical thinking championships.',
+    programs: ['WASSCE/WAEC', 'CRITISAP', 'Giveaway Charity'],
+    highlight: 'Kakata secondary school corridor participating in WASSCE/WAEC tutorials and CRITISAP championships.',
     cx: 178,
     cy: 185,
   },
@@ -99,8 +100,8 @@ export const COUNTY_IMPACTS: CountyImpact[] = [
     students: 690,
     schools: 9,
     evaluations: 6,
-    programs: ['CRITISAP', 'YCLA', 'CRGI', 'M&E'],
-    highlight: 'Active school governance dialogues, PTA scorecards, and youth civic fellowship projects.',
+    programs: ['CRITISAP', 'CEMP', 'Giveaway Charity'],
+    highlight: 'Active student critical thinking workshops, career mentorship sessions, and educational outreach.',
     cx: 215,
     cy: 145,
   },
@@ -111,8 +112,8 @@ export const COUNTY_IMPACTS: CountyImpact[] = [
     students: 520,
     schools: 7,
     evaluations: 4,
-    programs: ['CRITISAP', 'CEI', 'CRGI'],
-    highlight: 'Constructivist teacher coaching circles and coastal community learning outreach.',
+    programs: ['CRITISAP', 'WASSCE/WAEC', 'CEMP'],
+    highlight: 'Secondary student mentorship, exam preparation, and coastal community learning outreach.',
     cx: 205,
     cy: 225,
   },
@@ -123,8 +124,8 @@ export const COUNTY_IMPACTS: CountyImpact[] = [
     students: 460,
     schools: 6,
     evaluations: 4,
-    programs: ['CRITISAP', 'CRGI', 'M&E'],
-    highlight: 'Rural school accountability charters and northern corridor student mentorship camps.',
+    programs: ['CRITISAP', 'CEMP', 'MPP / PIB'],
+    highlight: 'Northern corridor student mentorship camps, critical thinking sessions, and online branding workshops.',
     cx: 275,
     cy: 148,
   },
@@ -135,8 +136,8 @@ export const COUNTY_IMPACTS: CountyImpact[] = [
     students: 220,
     schools: 3,
     evaluations: 2,
-    programs: ['YCLA', 'M&E'],
-    highlight: 'Youth civic leadership workshops and baseline educational quality assessments.',
+    programs: ['CEMP', 'MPP / PIB'],
+    highlight: 'Career guidance mentorship and online professional image and branding development.',
     cx: 195,
     cy: 78,
   },
@@ -147,8 +148,8 @@ export const COUNTY_IMPACTS: CountyImpact[] = [
     students: 180,
     schools: 2,
     evaluations: 1,
-    programs: ['CRGI', 'Giveaway Charity'],
-    highlight: 'Educational supply drives and rural PTA strengthening workshops.',
+    programs: ['Giveaway Charity', 'WASSCE/WAEC'],
+    highlight: 'Educational supply drives and academic support for underprivileged students.',
     cx: 252,
     cy: 258,
   },
@@ -171,7 +172,7 @@ export const UPCOMING_EVENTS: UpcomingEvent[] = [
   {
     id: 'wassce-prep-2027',
     title: 'WASSCE / WAEC Intensive Revision & Mock Exam Series',
-    programId: 'critisap',
+    programId: 'wassce-waec-tutorial',
     programTag: 'WASSCE / WAEC',
     dateISO: '2027-02-06T08:30:00Z',
     displayDate: 'February 6, 2027',
@@ -184,7 +185,7 @@ export const UPCOMING_EVENTS: UpcomingEvent[] = [
   {
     id: 'cemp-career-day-2027',
     title: 'Career Expertise Motivation Program (CEMP) Youth Summit',
-    programId: 'youth-civic-leadership',
+    programId: 'cemp',
     programTag: 'CEMP & Branding',
     dateISO: '2027-02-27T10:00:00Z',
     displayDate: 'February 27, 2027',
@@ -197,7 +198,7 @@ export const UPCOMING_EVENTS: UpcomingEvent[] = [
   {
     id: 'giveaway-charity-2027',
     title: 'Back-to-Term Giveaway Charity & Notebook Distribution Drive',
-    programId: 'community-resilience-governance',
+    programId: 'giveaway-charity',
     programTag: 'Giveaway Charity',
     dateISO: '2027-03-13T09:30:00Z',
     displayDate: 'March 13, 2027',
@@ -211,29 +212,14 @@ export const UPCOMING_EVENTS: UpcomingEvent[] = [
 
 export const STUDY_RESOURCES: StudyResource[] = [
   {
-    id: 'critisap-logic-handbook',
-    title: 'CRITISAP Student Critical Thinking & Argumentation Guide',
-    category: 'CRITISAP',
-    format: 'PDF Document',
-    pages: '3 Pages',
-    summary:
-      'A practical eight-stage analytical handbook for evaluating evidence, constructing sound academic arguments, diagnosing logical fallacies, and self-reviewing essays.',
-    highlights: [
-      'The 8 Stages of CRITISAP Analysis (Clarify to Position)',
-      'Anatomy of a sound argument: Claim, Grounds, Warrant, Qualifier & Rebuttal',
-      'Logical fallacies diagnostic matrix & drafting self-review checklist',
-    ],
-    filename: 'REO-LIBERIA-CRITISAP-Critical-Thinking-Guide.pdf',
-    pdfUrl: `${BASE}resources/REO-LIBERIA-CRITISAP-Critical-Thinking-Guide.pdf`,
-  },
-  {
-    id: 'wassce-exam-strategy',
-    title: 'WASSCE / WAEC High-Score Revision & Time Management Pack',
+    id: 'wassce-waec-tutorial-resource',
+    programId: 'wassce-waec-tutorial',
+    title: 'WASSCE/WAEC Tutorial Program',
     category: 'WASSCE/WAEC',
-    format: 'PDF Document',
+    format: 'PDF Revision Pack',
     pages: '4 Pages',
     summary:
-      'Structured syllabus mastery, phased countdown revision schedule, exam-hall pacing benchmarks, WAEC command word decoder, and weekly timetable template.',
+      'Provides academic support to national examination candidates by reviewing examination-related content, strengthening subject knowledge, and preparing them to perform well in the WASSCE/WAEC examinations.',
     highlights: [
       'Four-Pillar WASSCE High-Score System & 12-week countdown schedule',
       'Exam-hall time allocation protocols for Paper 1, Paper 2, English & Practicals',
@@ -243,29 +229,61 @@ export const STUDY_RESOURCES: StudyResource[] = [
     pdfUrl: `${BASE}resources/REO-LIBERIA-WASSCE-WAEC-Revision-Pack.pdf`,
   },
   {
-    id: 'me-dqa-toolkit',
-    title: 'M&E Field Data Quality Assessment (DQA) Checklist Package',
-    category: 'M&E Brief',
-    format: 'PDF Document',
-    pages: '4 Pages',
-    summary:
-      'Standardized field MEL protocol for verifying program data validity, reliability, integrity, precision, and timeliness across implementing partner sites.',
-    highlights: [
-      'Verification Factor (VF) calculation & 95%–105% tolerance standard',
-      'Five-Dimension DQA Field Verification Checklist (V1–T2)',
-      'Source-to-Report Recount sheet & Corrective Action Plan (CAP) sign-off',
-    ],
-    filename: 'REO-LIBERIA-ME-DQA-Checklist-Package.pdf',
-    pdfUrl: `${BASE}resources/REO-LIBERIA-ME-DQA-Checklist-Package.pdf`,
-  },
-  {
-    id: 'pib-branding-guide',
-    title: 'Professional Image & Personal Branding (PIB) Starter Workbook Package',
-    category: 'Career & Branding',
-    format: 'PDF Document',
+    id: 'critisap-resource',
+    programId: 'critisap',
+    title: 'Critical Thinking Students Advancement Program (CRITISAP)',
+    category: 'CRITISAP',
+    format: 'PDF Study Guide',
     pages: '3 Pages',
     summary:
-      'Structured self-assessment and action planning workbook for defining your core value proposition, executive presence, communication standards, and digital reputation.',
+      "Develops students' critical thinking, problem-solving, decision-making, and creative reasoning abilities to help them think independently and outside the box.",
+    highlights: [
+      'The 8 Stages of CRITISAP Analysis (Clarify to Position)',
+      'Anatomy of a sound argument: Claim, Grounds, Warrant, Qualifier & Rebuttal',
+      'Logical fallacies diagnostic matrix & drafting self-review checklist',
+    ],
+    filename: 'REO-LIBERIA-CRITISAP-Critical-Thinking-Guide.pdf',
+    pdfUrl: `${BASE}resources/REO-LIBERIA-CRITISAP-Critical-Thinking-Guide.pdf`,
+  },
+  {
+    id: 'cemp-resource',
+    programId: 'cemp',
+    title: 'Career Expertise Motivation Program (CEMP)',
+    category: 'CEMP',
+    format: 'Program Resource',
+    pages: 'Mentorship & Guidance',
+    summary:
+      'Guides and motivates learners and individuals in identifying, exploring, and pursuing suitable career paths through mentorship and career development activities.',
+    highlights: [
+      'Guided career path identification and personal strengths exploration',
+      'Structured mentorship sessions with experienced professionals',
+      'Career development workshops and motivational goal-setting activities',
+    ],
+  },
+  {
+    id: 'giveaway-charity-resource',
+    programId: 'giveaway-charity',
+    title: 'Giveaway Charity Program',
+    category: 'Giveaway Charity',
+    format: 'Program Resource',
+    pages: 'Student Support',
+    summary:
+      'Supports underprivileged students by providing essential educational materials to promote access to learning and improve their educational experiences.',
+    highlights: [
+      'Distribution of essential notebooks, pens, and classroom learning supplies',
+      'Direct educational support for underprivileged students and partner schools',
+      'Community outreach initiatives promoting equal access to learning',
+    ],
+  },
+  {
+    id: 'mpp-pib-resource',
+    programId: 'mpp-pib',
+    title: 'Mitigating Professional Pandemics (MPP) through Professional Image and Branding (PIB)',
+    category: 'MPP / PIB',
+    format: 'PDF Starter Workbook',
+    pages: '3 Pages',
+    summary:
+      'An online professional development platform that helps individuals build, strengthen, and promote positive professional images, identities, and personal brands.',
     highlights: [
       'Worksheet A: Brand Identity & 30-Second Positioning Pitch Canvas',
       'Worksheet B: Executive Presence & Communication Audit',

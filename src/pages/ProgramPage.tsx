@@ -15,8 +15,8 @@ import { PROGRAMS, type ProgramItem } from '../data/organizationData';
 const CATEGORIES: Array<'All' | ProgramItem['category']> = [
   'All',
   'Education & Youth',
-  'Evidence & M&E',
-  'Governance & Community',
+  'Career & Professional',
+  'Community & Charity',
 ];
 
 export default function ProgramPage() {
@@ -72,10 +72,12 @@ export default function ProgramPage() {
               Programs Transforming Classrooms, Data Systems &amp; Communities
             </h1>
             <p className="mt-4 text-base leading-relaxed text-[#0D2B24]/80 sm:text-lg">
-              Explore our active initiatives across Liberia—including our flagship{' '}
-              <strong>CRITISAP</strong> critical thinking advancement program,{' '}
-              <strong>Monitoring &amp; Evaluation (M&amp;E)</strong> practice, youth civic
-              fellowships, educator pedagogy labs, and community resilience dialogues.
+              Explore our active initiatives across Liberia—including our{' '}
+              <strong>WASSCE/WAEC Tutorial Program</strong>,{' '}
+              <strong>Critical Thinking Students Advancement Program (CRITISAP)</strong>,{' '}
+              <strong>Career Expertise Motivation Program (CEMP)</strong>,{' '}
+              <strong>Giveaway Charity Program</strong>, and{' '}
+              <strong>Mitigating Professional Pandemics (MPP) through Professional Image and Branding (PIB)</strong>.
             </p>
           </div>
 
@@ -134,7 +136,7 @@ export default function ProgramPage() {
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search CRITISAP, M&E, county..."
+                placeholder="Search WASSCE, CRITISAP, CEMP, PIB..."
                 aria-label="Search programs"
                 className="w-full rounded-xl border border-[#E5DDD0] bg-white py-2.5 pl-10 pr-4 text-sm text-[#0D2B24] placeholder:text-[#0D2B24]/45 focus:border-[#155E4B] focus:outline-none"
               />
