@@ -98,9 +98,9 @@ export default function HomePage() {
               <div className="relative">
                 <div className="overflow-hidden rounded-3xl border border-[#E5DDD0] bg-white shadow-xl">
                   <img
-                    src={`${import.meta.env.BASE_URL}images/hero-critisap.jpg`}
-                    alt="Liberian students collaborating in a CRITISAP critical thinking seminar"
-                    className="aspect-[16/11] w-full object-cover"
+                    src={`${import.meta.env.BASE_URL}images/home-critisap-hero.jpg`}
+                    alt="REO-LIBERIA educators and students gathered for a CRITISAP inter-school program session"
+                    className="aspect-[16/11] w-full object-cover object-center"
                   />
                 </div>
 
