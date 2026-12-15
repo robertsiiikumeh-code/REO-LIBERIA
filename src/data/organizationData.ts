@@ -11,6 +11,8 @@ export interface ProgramItem {
   cadence: string;
   image: string;
   imageAlt: string;
+  programPageImage?: string;
+  programPageImageAlt?: string;
   summary: string;
   overview: string;
   objectives: string[];
@@ -82,8 +84,10 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Montserrado, Margibi & Partner School Corridors',
     beneficiaries: 'National Examination Candidates Across Liberia',
     cadence: 'Intensive Revision Cycles & Graded Mock Examinations',
-    image: `${BASE}images/monitoring-evaluation.jpg`,
+    image: `${BASE}images/programs/program-wassce.jpg`,
     imageAlt: 'Liberian WASSCE and WAEC candidates preparing in a guided tutorial session',
+    programPageImage: `${BASE}images/programs/program-page-wassce.jpg`,
+    programPageImageAlt: 'Mr. Sam W. Wehye leading the WASSCE/WAEC English Paper 3 Tutorial Program',
     summary:
       'Provides academic support to national examination candidates by reviewing examination-related content, strengthening subject knowledge, and preparing them to perform well in the WASSCE/WAEC examinations.',
     overview:
@@ -118,8 +122,10 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Montserrado, Margibi, Bong, Grand Bassa & Nimba',
     beneficiaries: 'Secondary & Early-University Students',
     cadence: 'Intensive 4-Week Cycles & Inter-School Championships',
-    image: `${BASE}images/home-critisap-hero.jpg`,
+    image: `${BASE}images/programs/program-critisap.jpg`,
     imageAlt: 'REO-LIBERIA educators and students gathered for a CRITISAP program session',
+    programPageImage: `${BASE}images/programs/program-page-critisap.jpg`,
+    programPageImageAlt: 'Students holding the REO-LIBERIA Critical Thinking Students Advancement Program banner',
     summary:
       "Develops students' critical thinking, problem-solving, decision-making, and creative reasoning abilities to help them think independently and outside the box.",
     overview:
@@ -154,7 +160,7 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Monrovia, Paynesville & Virtual Nationwide',
     beneficiaries: 'Students, Graduates & Emerging Youth',
     cadence: 'Mentorship Forums, Workshops & Career Guidance Clinics',
-    image: `${BASE}images/leadership-team.jpg`,
+    image: `${BASE}images/programs/program-cemp.jpg`,
     imageAlt: 'Learners and mentors engaging in a Career Expertise Motivation Program session',
     summary:
       'Guides and motivates learners and individuals in identifying, exploring, and pursuing suitable career paths through mentorship and career development activities.',
@@ -187,7 +193,7 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Montserrado, Margibi & Underserved Communities',
     beneficiaries: 'Underprivileged Primary & Secondary Students',
     cadence: 'Academic Term Supply Drives & School Outreach',
-    image: `${BASE}images/community-impact.jpg`,
+    image: `${BASE}images/programs/program-giveaway.jpg`,
     imageAlt: 'REO-LIBERIA Giveaway Charity Program supporting students with educational materials',
     summary:
       'Supports underprivileged students by providing essential educational materials to promote access to learning and improve their educational experiences.',
@@ -220,8 +226,10 @@ export const PROGRAMS: ProgramItem[] = [
     counties: 'Online Platform (Liberia & Global Reach)',
     beneficiaries: 'Students, Graduates & Emerging Professionals',
     cadence: 'Online Sessions, Branding Clinics & Digital Learning Modules',
-    image: `${BASE}images/media/pic-3.jpeg`,
+    image: `${BASE}images/programs/program-mpp.jpg`,
     imageAlt: 'Participants engaging in Professional Image and Branding development',
+    programPageImage: `${BASE}images/programs/program-page-mpp.jpg`,
+    programPageImageAlt: 'Participants holding REO-LIBERIA Certificates of Participation',
     summary:
       'An online professional development platform that helps individuals build, strengthen, and promote positive professional images, identities, and personal brands.',
     overview:

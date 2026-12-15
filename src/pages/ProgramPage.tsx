@@ -177,8 +177,8 @@ export default function ProgramPage() {
                   >
                     <div className="relative aspect-[16/10] overflow-hidden bg-[#F2EDE4]">
                       <img
-                        src={program.image}
-                        alt={program.imageAlt}
+                        src={program.programPageImage ?? program.image}
+                        alt={program.programPageImageAlt ?? program.imageAlt}
                         className="h-full w-full object-cover"
                       />
                       <div className="absolute left-3.5 top-3.5 flex flex-wrap gap-2">
@@ -310,8 +310,8 @@ export default function ProgramPage() {
               <div className="flex flex-col justify-between gap-6 lg:col-span-5">
                 <div className="overflow-hidden rounded-2xl border border-[#E5DDD0]">
                   <img
-                    src={selectedProgram.image}
-                    alt={selectedProgram.imageAlt}
+                    src={selectedProgram.programPageImage ?? selectedProgram.image}
+                    alt={selectedProgram.programPageImageAlt ?? selectedProgram.imageAlt}
                     className="aspect-[16/10] w-full object-cover"
                   />
                 </div>
