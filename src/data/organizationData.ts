@@ -23,6 +23,8 @@ export interface ProgramItem {
 
 export interface LeaderPhotoItem {
   id: string;
+  name: string;
+  position: string;
   image: string;
   alt: string;
   badge?: string;
@@ -262,44 +264,60 @@ export const LEADERSHIP_STRUCTURE: LeadershipStructureChart = {
 export const LEADERSHIP_PHOTOS: LeaderPhotoItem[] = [
   {
     id: 'ceo',
+    name: 'Sam W. Wehye',
+    position: 'CEO',
     image: `${BASE}images/leaders/ceo.jpg`,
-    alt: 'REO-LIBERIA Founder and Chief Executive Officer',
-    badge: 'Founder / CEO',
+    alt: 'Sam W. Wehye, CEO of REO-LIBERIA',
+    badge: 'CEO',
   },
   {
     id: 'fs',
+    name: 'Janetta Gawolo',
+    position: 'Chief Financial Officer',
     image: `${BASE}images/leaders/fs.jpg`,
-    alt: 'REO-LIBERIA Leadership Member',
+    alt: 'Janetta Gawolo, Chief Financial Officer of REO-LIBERIA',
   },
   {
     id: 'leader-1',
+    name: 'Moses Vicah',
+    position: 'Coordinator of WASSCE/WAEC Tutorial',
     image: `${BASE}images/leaders/leader-1.jpg`,
-    alt: 'REO-LIBERIA Leadership Member',
+    alt: 'Moses Vicah, Coordinator of WASSCE/WAEC Tutorial at REO-LIBERIA',
   },
   {
     id: 'leader-2',
+    name: 'Alfred Mathias',
+    position: 'Chief Coordinator',
     image: `${BASE}images/leaders/leader-2.jpg`,
-    alt: 'REO-LIBERIA Leadership Member',
+    alt: 'Alfred Mathias, Chief Coordinator of REO-LIBERIA',
   },
   {
     id: 'leader-3',
+    name: 'Julius S. Walawulu',
+    position: 'Secretary General',
     image: `${BASE}images/leaders/leader-3.jpg`,
-    alt: 'REO-LIBERIA Leadership Member',
+    alt: 'Julius S. Walawulu, Secretary General of REO-LIBERIA',
   },
   {
     id: 'leader-5',
+    name: 'David Tabolo',
+    position: 'Director of Programs',
     image: `${BASE}images/leaders/leader-5.jpg`,
-    alt: 'REO-LIBERIA Leadership Member',
+    alt: 'David Tabolo, Director of Programs at REO-LIBERIA',
   },
   {
     id: 'leader-6',
+    name: 'E.Pacuse Wleh',
+    position: 'Assistant CEO',
     image: `${BASE}images/leaders/leader-6.jpg`,
-    alt: 'REO-LIBERIA Leadership Member',
+    alt: 'E.Pacuse Wleh, Assistant CEO of REO-LIBERIA',
   },
   {
     id: 'leader-7',
+    name: 'Lloyd M. Wesley',
+    position: 'Chairman of the Career Expertise Motivation Program (CEMP)',
     image: `${BASE}images/leaders/leader-7.jpg`,
-    alt: 'REO-LIBERIA Leadership Member',
+    alt: 'Lloyd M. Wesley, Chairman of the Career Expertise Motivation Program (CEMP) at REO-LIBERIA',
   },
 ];
 

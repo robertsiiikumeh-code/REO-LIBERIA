@@ -21,7 +21,7 @@ const ALL_LIGHTBOX_ITEMS: LightboxItem[] = [
   ...LEADERSHIP_PHOTOS.map((item) => ({
     image: item.image,
     alt: item.alt,
-    label: item.badge,
+    label: `${item.name} — ${item.position}`,
   })),
   {
     image: LEADERSHIP_STRUCTURE.image,
@@ -116,13 +116,13 @@ export default function LeadershipPage() {
             {LEADERSHIP_PHOTOS.map((leader, index) => (
               <figure
                 key={leader.id}
-                className="group relative overflow-hidden rounded-3xl border border-[#E5DDD0] bg-white p-2.5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#155E4B]/35 hover:shadow-xl"
+                className="group relative flex flex-col overflow-hidden rounded-3xl border border-[#E5DDD0] bg-white p-2.5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#155E4B]/35 hover:shadow-xl"
               >
                 <button
                   type="button"
                   onClick={() => setLightboxIndex(index)}
                   className="relative block w-full overflow-hidden rounded-2xl bg-[#E5DDD0]/40 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#155E4B] focus-visible:ring-offset-2"
-                  aria-label={`View full portrait: ${leader.badge ?? leader.alt}`}
+                  aria-label={`View full portrait: ${leader.name}, ${leader.position}`}
                 >
                   <div className="aspect-[3/4] w-full overflow-hidden">
                     <img
@@ -141,13 +141,22 @@ export default function LeadershipPage() {
                     <Expand className="h-4 w-4" />
                   </span>
 
-                  {/* Optional verified role badge (e.g., Founder / CEO) */}
+                  {/* Optional verified role badge (e.g., CEO) */}
                   {leader.badge && (
                     <span className="absolute bottom-3 left-3 inline-flex items-center rounded-full border border-white/20 bg-[#0D2B24]/85 px-3.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FBF9F5] shadow-sm backdrop-blur-sm">
                       {leader.badge}
                     </span>
                   )}
                 </button>
+
+                <figcaption className="flex flex-1 flex-col justify-start px-2.5 pb-2 pt-3.5">
+                  <h3 className="font-serif text-lg font-bold leading-snug text-[#0D2B24]">
+                    {leader.name}
+                  </h3>
+                  <p className="mt-1 text-xs font-medium leading-relaxed text-[#155E4B]">
+                    {leader.position}
+                  </p>
+                </figcaption>
               </figure>
             ))}
           </div>
