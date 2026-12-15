@@ -37,16 +37,29 @@ export default function HomePage() {
               </div>
 
               <h1 className="mt-6 font-serif text-4xl font-bold leading-[1.1] text-[#0D2B24] sm:text-5xl lg:text-[3.4rem]">
-                Cultivating Critical Thinkers &amp;{' '}
-                <span className="text-[#155E4B]">Evidence-Driven</span> Impact in Liberia.
+                Cultivating Start Doing{' '}
+                <span className="text-[#155E4B]">and Mitigating</span> Stop Dreaming
               </h1>
 
-              <p className="mt-6 max-w-xl text-base leading-relaxed text-[#0D2B24]/75 sm:text-lg">
-                REO-LIBERIA equips secondary scholars, classroom educators, and civil-society
-                partners with constructivist learning through <strong>CRITISAP</strong> and
-                rigorous <strong>Monitoring &amp; Evaluation (M&amp;E)</strong> frameworks that
-                turn community ambition into measurable progress.
-              </p>
+              <div className="mt-6 max-w-xl space-y-3 text-base leading-relaxed text-[#0D2B24]/75 sm:text-lg">
+                <p>
+                  REO-LIBERIA is the mitochondrion of life&apos;s discoveries, where impacts
+                  connect, services shape, and legacies define.
+                </p>
+                <p>
+                  We offer valuable programs anchored in consistent values, transforming
+                  professions and empowering individuals to move from STOP DREAMING to START DOING.
+                </p>
+                <p>
+                  At REO-LIBERIA, we believe that credentials may open doors, but potential,
+                  competence, and consistent performance keep you in the room.
+                </p>
+                <p>
+                  We don&apos;t just inspire dreams; we nurture potential, build capacity, shape
+                  professional identities, and create opportunities for meaningful impact.
+                </p>
+                <p>Welcome to the Hub of Legacy on the Continent!</p>
+              </div>
 
               <div className="mt-8 flex flex-wrap items-center gap-3.5">
                 <Link
