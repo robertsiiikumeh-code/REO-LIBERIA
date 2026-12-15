@@ -41,6 +41,23 @@ export default function HomePage() {
                 <span className="text-[#155E4B]">and Mitigating</span> Stop Dreaming
               </h1>
 
+              {/* Organization Motto Callout */}
+              <div className="mt-5 max-w-xl rounded-2xl border border-[#C86D2D]/30 bg-gradient-to-r from-[#0D2B24] to-[#155E4B] px-5 py-4 text-white shadow-md">
+                <div className="flex items-start gap-3.5">
+                  <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F4B97A]">
+                    <ShieldCheck className="h-5 w-5" />
+                  </div>
+                  <div>
+                    <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-[#F4B97A]">
+                      Our Motto
+                    </p>
+                    <p className="mt-1 font-serif text-lg font-bold italic leading-snug tracking-wide text-white sm:text-xl">
+                      &ldquo;Servicing To Get Prepared For The Worst&rdquo;
+                    </p>
+                  </div>
+                </div>
+              </div>
+
               <div className="mt-6 max-w-xl space-y-3 text-base leading-relaxed text-[#0D2B24]/75 sm:text-lg">
                 <p>
                   REO-LIBERIA is the mitochondrion of life&apos;s discoveries, where impacts
