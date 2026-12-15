@@ -47,6 +47,7 @@ export interface MediaItem {
   location: string;
   image: string;
   imageAlt: string;
+  imageClassName?: string;
   excerpt: string;
   body: string[];
 }
@@ -330,10 +331,11 @@ export const MEDIA_ITEMS: MediaItem[] = [
     date: 'November 18, 2026',
     readTime: '4 min read',
     location: 'Paynesville & Kakata',
-    image: `${BASE}images/hero-critisap.jpg`,
-    imageAlt: 'Students debating and collaborating at the CRITISAP showcase',
+    image: `${BASE}images/media/reo-certificate-awards.jpg`,
+    imageAlt: 'REO-LIBERIA student scholars holding official Certificates of Participation and school bags after completing the CRITISAP showcase',
+    imageClassName: 'object-cover object-[center_20%]',
     excerpt:
-      'Secondary scholars from 24 schools presented evidence-based solutions on urban drainage, digital literacy, and school governance during the four-week advancement finals.',
+      'Secondary scholars from 24 schools earned official REO-LIBERIA Certificates of Participation after presenting evidence-based solutions on urban drainage, digital literacy, and school governance.',
     body: [
       'Held across partner campuses in Paynesville and Kakata, this year’s CRITISAP Regional Showcase highlighted how structured critical-thinking mentorship transforms student confidence and analytical depth.',
       'Over four intensive weeks, student teams moved from foundational logic and fallacy recognition to original field research and live policy defense before educators and community leaders.',
@@ -348,49 +350,52 @@ export const MEDIA_ITEMS: MediaItem[] = [
     date: 'October 29, 2026',
     readTime: '6 min read',
     location: 'Nationwide (9 Counties)',
-    image: `${BASE}images/monitoring-evaluation.jpg`,
-    imageAlt: 'M&E specialists validating tablet survey metrics with local principals',
+    image: `${BASE}images/media/reo-classroom-assessment.jpg`,
+    imageAlt: 'Secondary school students completing classroom diagnostic assessments during a REO-LIBERIA evaluation session',
+    imageClassName: 'object-cover object-center',
     excerpt:
-      'Findings from 34 partner evaluations reveal how participatory community scorecards and rapid digital feedback accelerate instructional improvements within one academic term.',
+      'Findings from 34 partner school evaluations reveal how classroom diagnostic assessments and rapid feedback huddles accelerate instructional improvements within one academic term.',
     body: [
       'Traditional monitoring frameworks often extract survey data without returning usable insights to the schools and communities where data was collected. REO-LIBERIA’s 2026 Synthesis Brief documents a different model.',
-      'By pairing mobile ODK data verification with 48-hour school feedback huddles, partner principals and PTAs were able to identify attendance bottlenecks and textbook gaps mid-semester rather than waiting for year-end reports.',
+      'By pairing classroom diagnostic exercises and mobile data verification with 48-hour school feedback huddles, partner principals and PTAs were able to identify attendance bottlenecks and learning gaps mid-semester rather than waiting for year-end reports.',
       'The brief outlines practical templates for Data Quality Assessments (DQA), ethical youth interviewing, and transparent indicator dashboards suitable for local NGOs and county education offices.',
     ],
   },
   {
     id: 'paynesville-hub-expansion',
-    title: 'REO-LIBERIA Opens Expanded Youth Research & Constructivist Learning Hub in Paynesville',
+    title: 'REO-LIBERIA Expands Constructivist Classroom Facilitation & Student Learning Sessions',
     category: 'Press Release',
-    programTag: 'Digital & Research Lab',
+    programTag: 'Classroom Outreach',
     date: 'September 12, 2026',
     readTime: '3 min read',
     location: 'Paynesville, Montserrado',
-    image: `${BASE}images/community-impact.jpg`,
-    imageAlt: 'Students working with laptops and science models inside the Paynesville hub',
+    image: `${BASE}images/media/reo-classroom-facilitation.jpg`,
+    imageAlt: 'REO-LIBERIA facilitator leading an interactive classroom learning session with secondary school students',
+    imageClassName: 'object-cover object-center',
     excerpt:
-      'The solar-supported learning space provides weekend access to research mentorship, debate practice rooms, and offline digital libraries for neighboring public schools.',
+      'Trained REO-LIBERIA facilitators are bringing structured revision clinics, critical thinking workshops, and direct academic mentorship straight into partner school classrooms.',
     body: [
-      'Designed as an open civic and educational commons, the expanded Paynesville hub serves both CRITISAP student fellows and educators enrolled in the Constructivist Educator Institute.',
-      'Equipped with solar backup power, 28 workstations, and curated reference collections, the facility guarantees uninterrupted study hours for students preparing for national examinations and regional research capstones.',
-      'Community registration for the upcoming quarterly cohort is now open via school nominations and direct youth applications.',
+      'Designed as an active civic and educational model, REO-LIBERIA’s classroom outreach serves both CRITISAP student fellows and WASSCE/WAEC national examination candidates across partner campuses.',
+      'During interactive chalkboard-and-dialogue sessions, facilitators guide students through structured reasoning, exam preparation strategies, and collaborative peer problem solving.',
+      'School nominations and direct student registrations for the upcoming quarterly cohort are now open across Montserrado, Margibi, and partner county corridors.',
     ],
   },
   {
     id: 'county-governance-dialogues',
-    title: 'Photo Dispatch: Multi-Stakeholder School Governance Dialogues Across Bong & Nimba',
+    title: 'Photo Dispatch: Career Expertise Motivation Program (CEMP) & Community Leadership Showcase',
     category: 'Photo Dispatch',
-    programTag: 'Community Resilience',
+    programTag: 'CEMP & Leadership',
     date: 'August 04, 2026',
     readTime: '3 min read',
-    location: 'Gbarnga & Ganta',
-    image: `${BASE}images/leadership-team.jpg`,
-    imageAlt: 'REO-LIBERIA leadership and community partners planning county outreach',
+    location: 'Police Academy, Paynesville',
+    image: `${BASE}images/media/reo-cemp-handshake.jpg`,
+    imageAlt: 'REO-LIBERIA leadership and program facilitator shaking hands in front of the official Career Expertise Motivation Program banner',
+    imageClassName: 'object-cover object-[center_20%]',
     excerpt:
-      'Principals, PTA mothers, youth representatives, and county coordinators co-created transparent 90-day improvement commitments across 16 rural schools.',
+      'Facilitators, mentors, and youth leaders gathered at Faith Deliverance Ministry along Police Academy Road to inspire students toward purpose-driven career pathways.',
     body: [
-      'Across Bong and Nimba counties, community ownership remains the decisive factor behind durable educational outcomes. Our field team facilitated 16 participatory scorecard sessions connecting parents directly with school leadership.',
-      'Each session concluded with a signed, publicly posted 90-day action charter covering girls’ retention, classroom learning materials, and safe water access—tracked jointly by youth monitors and PTA officers.',
+      'Across Montserrado and partner counties, practical career mentorship remains a decisive catalyst for youth confidence and long-term academic persistence. Our team convened educators, guest facilitators, and emerging youth leaders for the Career Expertise Motivation Program.',
+      'Sessions connected secondary and early-university learners directly with experienced practitioners across education, administration, creative arts, and community leadership—equipping participants with actionable career roadmaps.',
     ],
   },
 ];

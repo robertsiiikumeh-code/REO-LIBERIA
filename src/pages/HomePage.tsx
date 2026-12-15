@@ -369,7 +369,7 @@ export default function HomePage() {
                 <img
                   src={item.image}
                   alt={item.imageAlt}
-                  className="aspect-[16/10] w-full object-cover"
+                  className={`aspect-[16/10] w-full ${item.imageClassName ?? 'object-cover'}`}
                 />
                 <div className="flex flex-1 flex-col p-6">
                   <div className="flex items-center justify-between text-xs">

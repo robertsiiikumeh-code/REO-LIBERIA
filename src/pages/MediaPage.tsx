@@ -35,14 +35,42 @@ const GALLERY_PHOTOS: Array<{
   imageClassName?: string;
 }> = [
     {
+      src: `${BASE}images/media/reo-certificate-awards.jpg`,
+      caption: 'Student scholars proudly displaying their official REO-LIBERIA Certificates of Participation and school bags',
+      tag: 'CRITISAP Awards',
+      imageClassName: 'object-cover object-top',
+    },
+    {
+      src: `${BASE}images/media/reo-classroom-facilitation.jpg`,
+      caption: 'REO-LIBERIA facilitator leading an interactive classroom instruction session with secondary school students',
+      tag: 'Classroom Outreach',
+    },
+    {
+      src: `${BASE}images/media/reo-classroom-assessment.jpg`,
+      caption: 'Secondary students focused on written diagnostic exercises and critical thinking worksheets in class',
+      tag: 'Student Assessment',
+    },
+    {
+      src: `${BASE}images/media/reo-cemp-handshake.jpg`,
+      caption: 'REO-LIBERIA leadership and guest facilitator greeting at the Career Expertise Motivation Program (CEMP) showcase',
+      tag: 'CEMP Leadership',
+      imageClassName: 'object-cover object-top',
+    },
+    {
+      src: `${BASE}images/media/reo-cemp-team-group.jpg`,
+      caption: 'REO-LIBERIA facilitators, coordinators, and youth participants gathered at Career Expertise 2.0',
+      tag: 'Career Expertise 2.0',
+      imageClassName: 'object-cover object-top',
+    },
+    {
+      src: `${BASE}images/media/reo-seminar-hall.jpg`,
+      caption: 'Partner school students participating in an interactive REO-LIBERIA educational seminar',
+      tag: 'Student Outreach',
+    },
+    {
       src: `${BASE}images/media/pic-1.jpeg`,
       caption: 'Students and youth participants gathered for a REO-LIBERIA educational seminar',
       tag: 'Youth Seminar',
-    },
-    {
-      src: `${BASE}images/media/pic-2.jpeg`,
-      caption: 'Partner school students participating in an interactive REO-LIBERIA learning session',
-      tag: 'Student Outreach',
     },
     {
       src: `${BASE}images/media/pic-3.jpeg`,
@@ -53,6 +81,7 @@ const GALLERY_PHOTOS: Array<{
       src: `${BASE}images/media/pic-4.jpeg`,
       caption: 'REO-LIBERIA team members and facilitators at a Revealers Educating Organization showcase',
       tag: 'REO Team',
+      imageClassName: 'object-cover object-top',
     },
     {
       src: `${BASE}images/media/pic-5.jpeg`,
@@ -71,26 +100,6 @@ const GALLERY_PHOTOS: Array<{
       caption: 'Official Emblem — Revealers Educating Organization (REO-LIBERIA), Est. 2024',
       tag: 'Official Brand',
       imageClassName: 'object-contain bg-white p-3',
-    },
-    {
-      src: `${BASE}images/hero-critisap.jpg`,
-      caption: 'CRITISAP Student Critical Thinking Seminar — Paynesville, Montserrado',
-      tag: 'CRITISAP',
-    },
-    {
-      src: `${BASE}images/monitoring-evaluation.jpg`,
-      caption: 'Field M&E Consultation with School Principals — Bong & Margibi Corridor',
-      tag: 'Monitoring & Evaluation',
-    },
-    {
-      src: `${BASE}images/community-impact.jpg`,
-      caption: 'Youth Digital & Applied Research Lab — Monrovia Learning Hub',
-      tag: 'Digital Literacy',
-    },
-    {
-      src: `${BASE}images/leadership-team.jpg`,
-      caption: 'Quarterly Strategic Planning & Governance Review — Monrovia HQ',
-      tag: 'Leadership',
     },
   ];
 
@@ -237,7 +246,7 @@ export default function MediaPage() {
                     <img
                       src={item.image}
                       alt={item.imageAlt}
-                      className="h-full w-full object-cover"
+                      className={`h-full w-full ${item.imageClassName ?? 'object-cover'}`}
                     />
                     <span className="absolute left-4 top-4 rounded-full bg-[#0D2B24]/90 px-3 py-1 text-xs font-semibold text-white">
                       {item.category}
@@ -568,7 +577,7 @@ export default function MediaPage() {
               <img
                 src={activeArticle.image}
                 alt={activeArticle.imageAlt}
-                className="aspect-[16/9] w-full object-cover"
+                className={`aspect-[16/9] w-full ${activeArticle.imageClassName ?? 'object-cover'}`}
               />
               <button
                 type="button"
