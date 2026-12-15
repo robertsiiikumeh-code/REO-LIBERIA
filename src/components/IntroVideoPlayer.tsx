@@ -79,8 +79,8 @@ const VIDEO_SCENES: VideoScene[] = [
     id: 'connect',
     chapter: '05 • Connect With Us',
     durationSec: 12,
-    image: `${BASE}images/leadership-team.jpg`,
-    imageAlt: 'REO-LIBERIA team and community leaders',
+    image: `${BASE}images/video/scene-5-connect.jpg`,
+    imageAlt: 'REO-LIBERIA representative seated in a modern office space ready to connect',
     eyebrow: 'Services Shaping • Impacts Connecting • Legacies Defining',
     headline: 'Connect With REO-LIBERIA',
     narration:
