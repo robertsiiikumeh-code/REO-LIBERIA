@@ -57,8 +57,8 @@ const VIDEO_SCENES: VideoScene[] = [
     id: 'objectives',
     chapter: '03 • Identity & Objectives',
     durationSec: 16,
-    image: `${BASE}images/hero-critisap.jpg`,
-    imageAlt: 'Liberian students engaged in a critical thinking session',
+    image: `${BASE}images/video/scene-3-objectives.jpg`,
+    imageAlt: 'REO-LIBERIA facilitator leading a sunlit classroom session with attentive Liberian students',
     eyebrow: 'About REO-LIBERIA • Five Core Objectives',
     headline: 'From the Space of Abstract to the Space of Concrete',
     narration:
