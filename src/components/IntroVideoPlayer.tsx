@@ -47,7 +47,7 @@ const VIDEO_SCENES: VideoScene[] = [
     chapter: '02 • Vision & Mission',
     durationSec: 16,
     image: `${BASE}images/video/scene-2-vision.jpg`,
-    imageAlt: 'Liberian students and mentors collaborating outdoors on campus',
+    imageAlt: 'REO-LIBERIA instructors guiding young learners in a bright community learning classroom',
     eyebrow: 'Our Guiding Purpose',
     headline: 'Making Quality Education Accessible to All',
     narration:
