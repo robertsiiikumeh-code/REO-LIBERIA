@@ -68,8 +68,8 @@ const VIDEO_SCENES: VideoScene[] = [
     id: 'programs',
     chapter: '04 • Five Core Programs',
     durationSec: 17,
-    image: `${BASE}images/community-impact.jpg`,
-    imageAlt: 'REO-LIBERIA community learning and educational empowerment',
+    image: `${BASE}images/video/scene-4-programs.jpg`,
+    imageAlt: 'REO-LIBERIA graduate in academic regalia on a sunlit university campus',
     eyebrow: 'Core Initiatives',
     headline: 'Five Programs Transforming Lives',
     narration:
