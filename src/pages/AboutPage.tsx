@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -5,14 +6,73 @@ import {
   BookOpen,
   Briefcase,
   Calendar,
+  ChevronDown,
   Eye,
   Gift,
+  Globe,
   Lightbulb,
   Quote,
   Sparkles,
   Target,
   Users,
 } from 'lucide-react';
+
+const STRATEGIC_PILLARS = [
+  {
+    number: '1',
+    title: 'Partnership',
+    description:
+      'Building strategic collaborations that promote shared growth and sustainable development.',
+  },
+  {
+    number: '2',
+    title: 'Research',
+    description:
+      'Generating knowledge, promoting innovation, and advancing evidence-based solutions.',
+  },
+  {
+    number: '3',
+    title: 'Professional Development',
+    description:
+      'Strengthening individual competencies, professional capacity, and career advancement.',
+  },
+  {
+    number: '4',
+    title: 'Representation and Networking',
+    description:
+      'Promoting professional visibility, meaningful connections, and access to opportunities.',
+  },
+];
+
+const ALIGNED_SDGS = [
+  {
+    code: 'SDG 4',
+    title: 'Quality Education',
+    description: 'Advancing inclusive education, learning opportunities, and lifelong learning.',
+  },
+  {
+    code: 'SDG 8',
+    title: 'Decent Work and Economic Growth',
+    description: 'Promoting career development, professional competencies, and employability.',
+  },
+  {
+    code: 'SDG 9',
+    title: 'Industry, Innovation and Infrastructure',
+    description:
+      'Encouraging research, innovation, critical thinking, and practical problem-solving.',
+  },
+  {
+    code: 'SDG 10',
+    title: 'Reduced Inequalities',
+    description: 'Expanding access to educational, professional, and developmental opportunities.',
+  },
+  {
+    code: 'SDG 17',
+    title: 'Partnerships for the Goals',
+    description:
+      'Strengthening institutional collaborations and networks for collective development.',
+  },
+];
 
 const OBJECTIVES = [
   'Promote accessible education',
@@ -61,6 +121,8 @@ const PROGRAMS_LIST = [
 ];
 
 export default function AboutPage() {
+  const [isCeoMessageOpen, setIsCeoMessageOpen] = useState(false);
+
   return (
     <div>
       {/* Page Hero / Organization Overview */}
@@ -136,6 +198,223 @@ export default function AboutPage() {
                     Reaching students, teachers, and other professionals through physical and
                     virtual programs.
                   </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* A Message from the Founder & CEO */}
+      <section id="ceo-message" className="border-b border-[#E5DDD0] bg-[#FBF9F5] py-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="overflow-hidden rounded-3xl border border-[#E5DDD0] bg-white shadow-sm">
+            <div className="grid items-center gap-8 p-6 sm:p-8 lg:grid-cols-12 lg:p-10">
+              {/* Structured CEO Portrait */}
+              <div className="lg:col-span-4">
+                <div className="mx-auto w-full max-w-[300px] overflow-hidden rounded-2xl border border-[#E5DDD0] bg-[#F2EDE4] shadow-md lg:max-w-none">
+                  <div className="relative aspect-[4/5] w-full overflow-hidden">
+                    <img
+                      src={`${import.meta.env.BASE_URL}images/ceo-sam-wehye-portrait.jpg`}
+                      alt="Sam W. Wehye, CEO — Revealers Educating Organization-Liberia (REO-LIBERIA)"
+                      className="h-full w-full object-cover object-[center_20%] transition duration-500 hover:scale-[1.02]"
+                    />
+                    <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0D2B24]/95 via-[#0D2B24]/65 to-transparent px-5 pb-4 pt-14">
+                      <p className="font-serif text-lg font-bold tracking-tight text-white">
+                        Sam W. Wehye, CEO
+                      </p>
+                      <p className="mt-0.5 font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-[#E09F3E]">
+                        Founder &amp; Chief Executive Officer
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Message Intro & Click Dropdown */}
+              <div className="lg:col-span-8">
+                <span className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#C86D2D]">
+                  Executive Message
+                </span>
+                <h2 className="mt-2 font-serif text-2xl font-bold leading-snug text-[#0D2B24] sm:text-3xl">
+                  A MESSAGE FROM THE FOUNDER &amp; CHIEF EXECUTIVE OFFICER
+                </h2>
+                <p className="mt-3 font-serif text-lg font-semibold text-[#155E4B]">
+                  Welcome to Revealers Educating Organization-Liberia (REO-LIBERIA)!
+                </p>
+
+                <div className="mt-5 rounded-2xl border border-[#E5DDD0] bg-[#F2EDE4]/60 px-5 py-4">
+                  <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#C86D2D]">
+                    Organizational Motto
+                  </p>
+                  <p className="mt-1 font-serif text-base font-semibold italic text-[#0D2B24] sm:text-lg">
+                    &ldquo;Servicing to Get Prepared for the Worst.&rdquo;
+                  </p>
+                </div>
+
+                <div className="mt-6 flex flex-wrap items-center gap-4">
+                  <button
+                    type="button"
+                    onClick={() => setIsCeoMessageOpen((prev) => !prev)}
+                    aria-expanded={isCeoMessageOpen}
+                    aria-controls="ceo-message-content"
+                    className="inline-flex cursor-pointer items-center gap-2.5 rounded-xl bg-[#0D2B24] px-6 py-3.5 text-sm font-semibold text-white shadow-xs transition hover:bg-[#155E4B] focus:outline-none focus:ring-2 focus:ring-[#155E4B] focus:ring-offset-2"
+                  >
+                    <span>
+                      {isCeoMessageOpen ? "Hide CEO's Message" : "Read the CEO's Message"}
+                    </span>
+                    <ChevronDown
+                      className={`h-4 w-4 text-[#E09F3E] transition-transform duration-300 ${
+                        isCeoMessageOpen ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+                  <span className="text-xs font-medium text-[#0D2B24]/65">
+                    {isCeoMessageOpen
+                      ? 'Click to collapse the full message'
+                      : 'Click the dropdown to read the full message'}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            {/* Expandable Full CEO Message */}
+            <div
+              id="ceo-message-content"
+              className={`grid transition-[grid-template-rows,opacity] duration-300 ease-in-out ${
+                isCeoMessageOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+              }`}
+              aria-hidden={!isCeoMessageOpen}
+            >
+              <div className="overflow-hidden">
+                <div className="border-t border-[#E5DDD0] bg-[#FBF9F5] px-6 py-8 sm:px-10 sm:py-10">
+                  <div className="mx-auto max-w-4xl space-y-5 text-base leading-relaxed text-[#0D2B24]/85">
+                    <p>
+                      It is my pleasure to welcome you to REO-LIBERIA, an education-focused,
+                      service-oriented, and nonprofit organization established on January 5, 2024,
+                      by few young educators and researchers united by a common vision of
+                      developing human potential and creating sustainable societal impact.
+                    </p>
+                    <p>
+                      Our existence is founded on a fundamental belief that the future is best
+                      secured through deliberate preparation. This belief is embodied in our
+                      organizational motto:{' '}
+                      <strong className="font-semibold text-[#0D2B24]">
+                        &ldquo;Servicing to Get Prepared for the Worst.&rdquo;
+                      </strong>{' '}
+                      It represents our commitment to equipping individuals, professionals, and
+                      communities with the knowledge, competencies, experiences, and networks
+                      necessary to anticipate challenges, navigate uncertainties, and remain
+                      productive in an ever-changing world.
+                    </p>
+                    <p>
+                      At REO-LIBERIA, we look beyond immediate achievements and prioritize the
+                      long-term value of our interventions. We aspire to nurture learners who
+                      become competent professionals, professionals who emerge as transformative
+                      leaders, and empowered individuals who become catalysts for positive change.
+                      Our goal is not simply to deliver services but to create lasting
+                      opportunities, strengthen human capacity, and establish a legacy of
+                      sustainable development.
+                    </p>
+
+                    {/* Four Strategic Pillars */}
+                    <div className="pt-3">
+                      <p className="font-serif text-lg font-bold text-[#0D2B24]">
+                        Our institutional direction is anchored in four strategic pillars:
+                      </p>
+                      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                        {STRATEGIC_PILLARS.map((pillar) => (
+                          <div
+                            key={pillar.number}
+                            className="rounded-2xl border border-[#E5DDD0] bg-white p-5 shadow-xs"
+                          >
+                            <div className="flex items-center gap-3">
+                              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#E3F1EC] font-mono text-xs font-bold text-[#155E4B]">
+                                {pillar.number}
+                              </span>
+                              <h3 className="font-serif text-base font-bold text-[#0D2B24]">
+                                {pillar.title}
+                              </h3>
+                            </div>
+                            <p className="mt-2.5 text-sm leading-relaxed text-[#0D2B24]/80">
+                              {pillar.description}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                    {/* UN Sustainable Development Goals */}
+                    <div className="pt-3">
+                      <div className="flex items-center gap-2 text-[#155E4B]">
+                        <Globe className="h-5 w-5 text-[#C86D2D]" />
+                        <p className="font-serif text-lg font-bold text-[#0D2B24]">
+                          Accordingly, REO-LIBERIA&apos;s interventions are aligned with the
+                          United Nations Sustainable Development Goals (SDGs), particularly:
+                        </p>
+                      </div>
+                      <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                        {ALIGNED_SDGS.map((sdg) => (
+                          <div
+                            key={sdg.code}
+                            className="rounded-2xl border border-[#E5DDD0] bg-white p-4 shadow-xs"
+                          >
+                            <span className="inline-block rounded-md bg-[#FBF0DA] px-2.5 py-0.5 font-mono text-xs font-bold text-[#C86D2D]">
+                              {sdg.code}
+                            </span>
+                            <h3 className="mt-2 font-serif text-base font-bold text-[#0D2B24]">
+                              {sdg.code} &ndash; {sdg.title}
+                            </h3>
+                            <p className="mt-1 text-sm leading-relaxed text-[#0D2B24]/80">
+                              {sdg.description}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                    <p className="pt-2">
+                      Our commitment goes beyond aligning with these global goals; it is about
+                      translating their aspirations into meaningful interventions and measurable
+                      outcomes within the communities we serve.
+                    </p>
+                    <p>
+                      As we continue to grow, we invite development partners, educational
+                      institutions, professionals, volunteers, and well-meaning individuals to join
+                      us in advancing this vision. Together, we can transform potential into
+                      performance, opportunities into achievements, and services into sustainable
+                      impact.
+                    </p>
+
+                    {/* Closing Signature Block */}
+                    <div className="mt-6 rounded-2xl border border-[#E5DDD0] bg-[#0D2B24] p-6 text-white sm:p-8">
+                      <p className="font-serif text-lg font-semibold leading-relaxed text-emerald-100">
+                        At REO-LIBERIA, services shape us, impacts connect us, and legacies define
+                        us.
+                      </p>
+                      <p className="mt-2 font-serif text-xl font-bold text-[#E09F3E]">
+                        Welcome to the hub of impact, innovation, and legacy!
+                      </p>
+                      <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-white/15 pt-4">
+                        <div>
+                          <p className="font-serif text-base font-bold text-white">
+                            Sam W. Wehye, CEO
+                          </p>
+                          <p className="font-mono text-xs uppercase tracking-[0.14em] text-emerald-200/80">
+                            Founder &amp; Chief Executive Officer &bull; REO-LIBERIA
+                          </p>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => setIsCeoMessageOpen(false)}
+                          className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold text-white transition hover:bg-white/20"
+                        >
+                          Collapse Message
+                          <ChevronDown className="h-3.5 w-3.5 rotate-180" />
+                        </button>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
