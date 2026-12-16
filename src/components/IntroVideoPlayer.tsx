@@ -36,7 +36,7 @@ const VIDEO_SCENES: VideoScene[] = [
     chapter: '01 • Who We Are',
     durationSec: 17,
     image: `${BASE}images/video/scene-1-intro.jpg`,
-    imageAlt: 'Young Liberian educators mentoring students in a sunlit classroom',
+    imageAlt: 'REO-LIBERIA speaker at a modern conference podium wearing the Legacy on the Count shirt',
     eyebrow: 'Founded January 5, 2024 • Nonprofit Education Organization',
     headline: 'The Revealers Educating Organization (REO-LIBERIA)',
     narration:
