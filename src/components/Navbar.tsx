@@ -44,7 +44,7 @@ export function BrandMark({ light = false }: { light?: boolean }) {
             light ? 'text-emerald-200/80' : 'text-[#155E4B]'
           }`}
         >
-          Think • Evaluate • Advance
+          Service. Impact. Legacy.
         </span>
       </div>
     </div>
