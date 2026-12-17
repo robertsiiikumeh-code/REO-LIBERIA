@@ -175,6 +175,8 @@ export default function AboutPage() {
                   <img
                     src={`${import.meta.env.BASE_URL}images/ceo-sam-wehye.jpg`}
                     alt="CEO Sam W. Wehye — REO-LIBERIA"
+                    loading="lazy"
+                    decoding="async"
                     className="aspect-[4/3] w-full object-cover object-top"
                   />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0D2B24]/90 via-[#0D2B24]/50 to-transparent px-5 pb-4 pt-10">
@@ -217,6 +219,8 @@ export default function AboutPage() {
                     <img
                       src={`${import.meta.env.BASE_URL}images/ceo-sam-wehye-portrait.jpg`}
                       alt="Sam W. Wehye, CEO — Revealers Educating Organization-Liberia (REO-LIBERIA)"
+                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover object-[center_20%] transition duration-500 hover:scale-[1.02]"
                     />
                     <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0D2B24]/95 via-[#0D2B24]/65 to-transparent px-5 pb-4 pt-14">

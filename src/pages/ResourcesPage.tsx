@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -10,6 +10,8 @@ import {
   FileText,
   HelpCircle,
   RotateCcw,
+  Wifi,
+  WifiOff,
   XCircle,
 } from 'lucide-react';
 import {
@@ -30,6 +32,20 @@ const CATEGORIES: Array<'All' | StudyResource['category']> = [
 
 export default function ResourcesPage() {
   const [selectedCategory, setSelectedCategory] = useState<'All' | StudyResource['category']>('All');
+  const [isOnline, setIsOnline] = useState(() =>
+    typeof navigator !== 'undefined' ? navigator.onLine : true
+  );
+
+  useEffect(() => {
+    const handleOnline = () => setIsOnline(true);
+    const handleOffline = () => setIsOnline(false);
+    window.addEventListener('online', handleOnline);
+    window.addEventListener('offline', handleOffline);
+    return () => {
+      window.removeEventListener('online', handleOnline);
+      window.removeEventListener('offline', handleOffline);
+    };
+  }, []);
 
   // Interactive Quiz State
   const [questionIndex, setQuestionIndex] = useState(0);
@@ -74,9 +90,30 @@ export default function ResourcesPage() {
       <section className="border-b border-[#E5DDD0] bg-[#F2EDE4]/60 py-14 lg:py-18">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#155E4B]/20 bg-white px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#155E4B]">
-              <BookOpen className="h-3.5 w-3.5 text-[#C86D2D]" />
-              Student Learning Hub &amp; Toolkits
+            <div className="flex flex-wrap items-center gap-2.5">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#155E4B]/20 bg-white px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#155E4B]">
+                <BookOpen className="h-3.5 w-3.5 text-[#C86D2D]" />
+                Student Learning Hub &amp; Toolkits
+              </div>
+              <div
+                className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 font-mono text-[11px] font-semibold ${
+                  isOnline
+                    ? 'border-[#155E4B]/20 bg-[#E3F1EC] text-[#155E4B]'
+                    : 'border-[#C86D2D]/30 bg-[#FBF0DA] text-[#C86D2D]'
+                }`}
+              >
+                {isOnline ? (
+                  <>
+                    <Wifi className="h-3.5 w-3.5" />
+                    Offline Study Mode Ready
+                  </>
+                ) : (
+                  <>
+                    <WifiOff className="h-3.5 w-3.5" />
+                    Offline Mode Active — Quiz &amp; Cached PDFs Available
+                  </>
+                )}
+              </div>
             </div>
             <h1 className="mt-4 font-serif text-4xl font-bold leading-tight text-[#0D2B24] sm:text-5xl">
               Resources, Study Packs &amp; Practice Quiz

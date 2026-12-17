@@ -48,15 +48,21 @@ const PAYMENT_CHANNELS = [
     id: 'momo',
     provider: 'Lonestar Cell MTN Mobile Money (MoMo)',
     number: '0880347240',
+    ussd: '*156#',
     accountName: 'Revealers Educating Organization (REO-LIBERIA)',
   },
   {
     id: 'orange',
     provider: 'Orange Money Liberia',
     number: '0778665382',
+    ussd: '*144#',
     accountName: 'Revealers Educating Organization (REO-LIBERIA)',
   },
 ];
+
+const CAMPAIGN_GOAL_STUDENTS = 1000;
+const CAMPAIGN_REACHED_STUDENTS = 720;
+const CAMPAIGN_PERCENT = Math.round((CAMPAIGN_REACHED_STUDENTS / CAMPAIGN_GOAL_STUDENTS) * 100);
 
 export default function SupportPage() {
   const [selectedAmount, setSelectedAmount] = useState<number>(25);
@@ -98,6 +104,41 @@ export default function SupportPage() {
             <p className="mt-4 text-base leading-relaxed text-[#0D2B24]/80 sm:text-lg">
               Every contribution directly funds composition notebooks for underprivileged learners,
               WASSCE/WAEC revision packs, and CRITISAP critical-thinking cohorts across Liberia.
+            </p>
+          </div>
+
+          {/* 2026–2027 Sponsor-a-Scholar Progress Bar */}
+          <div className="mt-8 max-w-3xl rounded-3xl border border-[#E5DDD0] bg-white p-6 shadow-xs">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#155E4B]">
+                  2026–2027 Sponsor-a-Scholar Drive
+                </p>
+                <p className="mt-1 font-serif text-lg font-bold text-[#0D2B24]">
+                  {CAMPAIGN_REACHED_STUDENTS.toLocaleString()}+ of{' '}
+                  {CAMPAIGN_GOAL_STUDENTS.toLocaleString()} Students &amp; Educators Reached
+                </p>
+              </div>
+              <span className="rounded-full bg-[#E3F1EC] px-3 py-1 font-mono text-xs font-bold text-[#155E4B]">
+                {CAMPAIGN_PERCENT}% to Milestone
+              </span>
+            </div>
+            <div
+              className="mt-3.5 h-3 w-full overflow-hidden rounded-full bg-[#F2EDE4]"
+              role="progressbar"
+              aria-valuenow={CAMPAIGN_PERCENT}
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-label="Sponsor-a-Scholar campaign progress"
+            >
+              <div
+                className="h-full rounded-full bg-gradient-to-r from-[#155E4B] to-[#C86D2D] transition-all duration-500"
+                style={{ width: `${CAMPAIGN_PERCENT}%` }}
+              />
+            </div>
+            <p className="mt-2.5 text-xs text-[#0D2B24]/70">
+              Help us reach the next 280 secondary scholars with notebooks, WASSCE mock exams, and
+              CRITISAP critical-thinking workshops.
             </p>
           </div>
         </div>
@@ -214,7 +255,12 @@ export default function SupportPage() {
                           )}
                         </button>
                       </div>
-                      <p className="mt-1 text-xs text-[#0D2B24]/65">{channel.accountName}</p>
+                      <div className="mt-1 flex flex-wrap items-center justify-between gap-2 text-xs text-[#0D2B24]/65">
+                        <span>{channel.accountName}</span>
+                        <span className="rounded-md bg-[#E3F1EC] px-2 py-0.5 font-mono text-[11px] font-semibold text-[#155E4B]">
+                          Dial {channel.ussd}
+                        </span>
+                      </div>
                     </div>
                   ))}
                 </div>

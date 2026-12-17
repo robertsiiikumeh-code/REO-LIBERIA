@@ -18,6 +18,7 @@ import IntroVideoPlayer from '../components/IntroVideoPlayer';
 import LiberiaImpactMap from '../components/LiberiaImpactMap';
 import EventsSection from '../components/EventsSection';
 import TestimonialsCarousel from '../components/TestimonialsCarousel';
+import CohortAlertsSection from '../components/CohortAlertsSection';
 import { ANDROID_APK_DOWNLOAD_URL } from '../components/InstallAppBanner';
 
 export default function HomePage() {
@@ -130,6 +131,8 @@ export default function HomePage() {
                   <img
                     src={`${import.meta.env.BASE_URL}images/home-critisap-hero.jpg`}
                     alt="REO-LIBERIA educators and students gathered for a CRITISAP inter-school program session"
+                    fetchPriority="high"
+                    decoding="async"
                     className="aspect-[16/11] w-full object-cover object-center"
                   />
                 </div>
@@ -266,6 +269,8 @@ export default function HomePage() {
                   <img
                     src={program.image}
                     alt={program.imageAlt}
+                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
                   />
                   <div className="absolute left-4 top-4 flex items-center gap-2">
@@ -399,6 +404,8 @@ export default function HomePage() {
                 <img
                   src={item.image}
                   alt={item.imageAlt}
+                  loading="lazy"
+                  decoding="async"
                   className={`aspect-[16/10] w-full ${item.imageClassName ?? 'object-cover'}`}
                 />
                 <div className="flex flex-1 flex-col p-6">
@@ -427,6 +434,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <CohortAlertsSection />
 
       {/* Partnership Callout */}
       <section className="border-t border-[#E5DDD0] bg-[#F2EDE4] py-16">

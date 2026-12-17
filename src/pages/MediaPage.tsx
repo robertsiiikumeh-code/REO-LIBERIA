@@ -246,6 +246,8 @@ export default function MediaPage() {
                     <img
                       src={item.image}
                       alt={item.imageAlt}
+                      loading="lazy"
+                      decoding="async"
                       className={`h-full w-full ${item.imageClassName ?? 'object-cover'}`}
                     />
                     <span className="absolute left-4 top-4 rounded-full bg-[#0D2B24]/90 px-3 py-1 text-xs font-semibold text-white">

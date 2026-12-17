@@ -179,6 +179,8 @@ export default function ProgramPage() {
                       <img
                         src={program.programPageImage ?? program.image}
                         alt={program.programPageImageAlt ?? program.imageAlt}
+                        loading="lazy"
+                        decoding="async"
                         className="h-full w-full object-cover"
                       />
                       <div className="absolute left-3.5 top-3.5 flex flex-wrap gap-2">

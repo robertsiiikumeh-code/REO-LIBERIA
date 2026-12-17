@@ -148,3 +148,27 @@ html.dark .text-\[\#C86D2D\] {
 html.dark .bg-editorial-grid {
   background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
 }
+
+/* Keyboard Accessibility & Reduced Motion */
+:focus-visible {
+  outline: 2px solid #155e4b;
+  outline-offset: 2px;
+}
+
+html.dark :focus-visible {
+  outline-color: #e09f3e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
